@@ -1,0 +1,80 @@
+# Python / APWorld
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Archipelago build outputs
+*.apworld
+
+# Unreal Engine 4 (ModdingKit / UE4Editor)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj/
+*.xcworkspace/
+*.log
+
+# Cooked / packaged mod outputs
+*.pak
+*.ucas
+*.utoc
+*.sig
+
+# CMake / Native C++ (UE4SS DLL)
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+out/
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll
+
+# IDEs & Editors
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Win64 cross-build of the UE4SS mod
+mod/ue4ss/build-win64/
+
+# Local build configuration (make config)
+/.config
+
+# Private design notes (tracked only on main-private)
+/docs/

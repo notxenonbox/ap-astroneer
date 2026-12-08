@@ -1,0 +1,58 @@
+diff --git a/Astro.uproject b/Astro.uproject
+index 3ffb1e3..a44cf16 100644
+--- a/Astro.uproject
++++ b/Astro.uproject
+@@ -18,6 +18,11 @@
+ 			"Name": "Terrain2",
+ 			"Type": "Runtime",
+ 			"LoadingPhase": "Default"
++		},
++		{
++			"Name": "ArchipelagoEditorTools",
++			"Type": "Editor",
++			"LoadingPhase": "Default"
+ 		}
+ 	],
+ 	"Plugins": [
+@@ -26,4 +31,4 @@
+ 			"Enabled": true
+ 		}
+ 	]
+-}
++}
+\ No newline at end of file
+diff --git a/Source/Astro.Target.cs b/Source/Astro.Target.cs
+index 01e89b7..efcc225 100644
+--- a/Source/Astro.Target.cs
++++ b/Source/Astro.Target.cs
+@@ -14,7 +14,7 @@ public class AstroTarget : TargetRules {
+ 		{
+ 			// uncomment to disable ModDeployer
+ 			
+-			//DisablePlugins.Add("ModDeployer");
++			DisablePlugins.Add("ModDeployer");
+ 		}
+ 	}
+ }
+diff --git a/Source/AstroEditor.Target.cs b/Source/AstroEditor.Target.cs
+index 2cd8a6a..ef3d30c 100644
+--- a/Source/AstroEditor.Target.cs
++++ b/Source/AstroEditor.Target.cs
+@@ -7,14 +7,15 @@ public class AstroEditorTarget : TargetRules {
+ 		ExtraModuleNames.AddRange(new string[] {
+ 			"Astro",
+ 			"MessageOfTheDay",
+-			"Terrain2"
++			"Terrain2",
++			"ArchipelagoEditorTools"
+ 		});
+ 
+ 		if (Target.Platform == UnrealTargetPlatform.Linux)
+ 		{
+ 			// uncomment to disable ModDeployer
+ 
+-			//DisablePlugins.Add("ModDeployer");
++			DisablePlugins.Add("ModDeployer");
+ 		}
+ 	}
+ }

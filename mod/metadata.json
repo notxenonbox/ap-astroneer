@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "name": "Astroneer Archipelago",
+  "mod_id": "APAstroneer",
+  "author": "ap-astroneer contributors",
+  "description": "Standalone Archipelago multiworld randomizer client and gameplay hooks for Astroneer.",
+  "version": "0.3.1",
+  "game_build": "1.45.1.0",
+  "sync": "serverclient",
+  "homepage": "",
+  "enable_ue4ss": true,
+  "integrator": {
+    "persistent_actors": [],
+    "linked_actor_components": {},
+    "item_list_entries": {},
+    "mission_trailheads": []
+  }
+}

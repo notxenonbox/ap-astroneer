@@ -1,0 +1,23 @@
+# Astroneer Archipelago player options (alpha).
+# Put this file in the host's Players/ folder; the host also needs astroneer.apworld in custom_worlds/.
+name: YourSlotName        # the slot name you type into the in-game Archipelago panel (case-sensitive)
+description: Astroneer
+game: Astroneer
+
+Astroneer:
+  # unidentified_satellite: activate all 7 planet cores and finish the vanilla ending
+  # core_hunt: activate core_hunt_count Gateway Engines (good for short runs)
+  # gateway_network: activate a Gateway Chamber on every planet
+  goal: core_hunt
+  core_hunt_count: 2      # 1-7, only used with goal: core_hunt
+
+  catalog_checks: true    # buying a Research Catalog entry sends a check instead of unlocking it
+  snail_missions: false
+  rail_missions: false
+  chronos_missions: false
+  gateway_chambers_mode: first_per_planet   # or all_chambers (34 checks)
+  wanderer_probes: false
+  byte_milestones: false
+  blueprint_grouping: individual            # or grouped (themed tech bundles)
+
+  death_link: false

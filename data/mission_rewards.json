@@ -1,0 +1,1414 @@
+{
+  "Chronos001": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/FaultFinder/FaultFinder_Eva_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos002": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos002a": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos002b": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos002c": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos002d": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Shuttle_Large": 1,
+      "/Game/Items/ItemTypes/Components/Thruster_Consumable": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Shuttle_Large"
+    ],
+    "byte_reward": 0
+  },
+  "Chronos003": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos004": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos005": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos005a": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Oxygenator_T1": 1,
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos005b": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Storage_Tall_T2_T1x24_IT": 1,
+      "/Game/Items/ItemTypes/Components/Thruster_Consumable": 2,
+      "/Game/Items/ItemTypes/Minables/LiquidCanister": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos006": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos007a": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos007b": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos007c": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/ItemTypes/Fireworks": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos007d": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos007e": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos007f": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos007g": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Thruster_Consumable": 2,
+      "/Game/Items/ItemTypes/Seeds/ItemType_Seed_FractalRose": 6
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos008a": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos008b": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos008c": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/ItemTypes/Fireworks": 2
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos008d": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos008e": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos008f": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/ItemType_Camera_T1": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos008g": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Thruster_Consumable": 2,
+      "/Game/Items/ItemTypes/Seeds/ItemType_Seed_FractalRose": 6
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos009a": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos009b": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos009c": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/ItemTypes/Fireworks": 3
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos009d": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos009e": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos009f": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos009g": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos010": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos011": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos012": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Chronos013": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {},
+    "research_rewards": [
+      "/Game/Items/FaultFinder/FaultFinder_Crafted_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Chronos014": {
+    "source": "/Game/Missions/MissionTrailhead07-Chronos",
+    "rewards": {
+      "/Game/Items/Snails/TerrariumFox_Eva_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Hack001": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Hack003": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Hack004": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Hack005": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {
+      "/Game/U32_Expansion/Items/Ruby/Ruby_IT": 1
+    },
+    "research_rewards": [
+      "/Game/U32_Expansion/Items/Ruby/Ruby_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Hack006": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Hack007": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {
+      "/Game/U32_Expansion/Items/PortalSpawner/GlitchwalkerPortalSpawner_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Hack008": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Hack009": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "LTEAnniversary2024": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/ConsumableJumpjet_IT": 1,
+      "/Game/Items/ItemTypes/Components/Wind_Medium": 2,
+      "/Game/Items/ItemTypes/WorkLight": 1,
+      "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item8_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "LTEAnniversary2024_Stage2": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {
+      "/Game/Items/ItemTypes/Intermediates/Aluminum": 1,
+      "/Game/Items/ItemTypes/Intermediates/Copper": 1,
+      "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Ingredient1_IT": 1,
+      "/Game/Vehicles/Rails/RailPost_ShortBundle_ItemType": 1
+    },
+    "research_rewards": [
+      "/Game/Vehicles/Rails/RailCar_Engine_ItemType",
+      "/Game/Vehicles/Rails/RailCar_ItemType",
+      "/Game/Vehicles/Rails/RailPost_ShortBundle_ItemType",
+      "/Game/Vehicles/Rails/RailPost_TallBundle_ItemType"
+    ],
+    "byte_reward": 500
+  },
+  "LTEAnniversary2024_Stage3": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/MediumGasCanister_IT": 1,
+      "/Game/Items/ItemTypes/Components/MediumResourceCanister_IT": 1,
+      "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Ingredient2_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "LTEFall": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "LTEFallV2": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/ResourceTapper": 1,
+      "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Ingredient1_IT": 1,
+      "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Ingredient2_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "LTESpring": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "LTESpringV2": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {
+      "/Game/Scenarios/Limited/2024_LTE_Spring/Spring_EventItem1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "LTESummer": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "LTESummerV2": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {
+      "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Ingredient1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "LTEWinter": {
+    "source": "/Game/Missions/MissionLTEs",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Mission_2-1": {
+    "source": "/Game/Missions/MissionTrailhead02-Gateways",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Mission_2-2": {
+    "source": "/Game/Missions/MissionTrailhead02-Gateways",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 1000
+  },
+  "Mission_2-3": {
+    "source": "/Game/Missions/MissionTrailhead02-Gateways",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 2000
+  },
+  "Mission_2-4": {
+    "source": "/Game/Missions/MissionTrailhead02-Gateways",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 2500
+  },
+  "Mission_2-5": {
+    "source": "/Game/Missions/MissionTrailhead02-Gateways",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 10000
+  },
+  "Mission_2-6": {
+    "source": "/Game/Missions/MissionTrailhead02-Gateways",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 3
+    },
+    "research_rewards": [],
+    "byte_reward": 5000
+  },
+  "Mission_3-1": {
+    "source": "/Game/Missions/MissionTrailhead03-Wanderer",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/ConsumableJumpjet_IT": 2
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Mission_3-2": {
+    "source": "/Game/Missions/MissionTrailhead03-Wanderer",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 5000
+  },
+  "Mission_3-3": {
+    "source": "/Game/Missions/MissionTrailhead03-Wanderer",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 10000
+  },
+  "Mission_3-4": {
+    "source": "/Game/Missions/MissionTrailhead03-Wanderer",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T2": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 5000
+  },
+  "Rails000": {
+    "source": "/Game/Missions/MissionTrailhead06-Railways",
+    "rewards": {
+      "/Game/Items/ItemTypes/Missions/RiftAnchor_RailsA_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails001": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails002a": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 750
+  },
+  "Rails002b": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 750
+  },
+  "Rails003": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {},
+    "research_rewards": [
+      "/Game/Vehicles/Rails/RailCar_Engine_ItemType",
+      "/Game/Vehicles/Rails/RailPost_ShortBundle_ItemType"
+    ],
+    "byte_reward": 0
+  },
+  "Rails004a": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {
+      "/Game/Vehicles/Rails/RailCar_ItemType": 2
+    },
+    "research_rewards": [
+      "/Game/Vehicles/Rails/RailCar_ItemType"
+    ],
+    "byte_reward": 0
+  },
+  "Rails004b": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {
+      "/Game/Vehicles/Rails/RailPost_JunctionBundle_ItemType": 1
+    },
+    "research_rewards": [
+      "/Game/Vehicles/Rails/RailPost_JunctionBundle_ItemType"
+    ],
+    "byte_reward": 0
+  },
+  "Rails005": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Augment_HardTerrain_3": 1,
+      "/Game/Items/ItemTypes/Components/Oxygen_Tank_Small": 1,
+      "/Game/Items/ItemTypes/WorkLight": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails006": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Trade_Module": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Trade_Module"
+    ],
+    "byte_reward": 0
+  },
+  "Rails007a": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {
+      "/Game/Items/ItemTypes/Minables/Scrap": 3
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails007b": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {
+      "/Game/Items/ItemTypes/Collectibles/EXO_Chip_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails008": {
+    "source": "/Game/Missions/MissionRails-DepotA",
+    "rewards": {
+      "/Game/Items/ItemTypes/Missions/RiftAnchor_RailsB_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails009": {
+    "source": "/Game/Missions/MissionRails-DepotB",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails010a": {
+    "source": "/Game/Missions/MissionRails-DepotB",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 750
+  },
+  "Rails010b": {
+    "source": "/Game/Missions/MissionRails-DepotB",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 750
+  },
+  "Rails011": {
+    "source": "/Game/Missions/MissionRails-DepotB",
+    "rewards": {
+      "/Game/Vehicles/Rails/RailCar_Engine_ItemType": 1,
+      "/Game/Vehicles/Rails/RailPost_JunctionBundle_ItemType": 1,
+      "/Game/Vehicles/Rails/RailPost_ShortBundle_ItemType": 2
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails012": {
+    "source": "/Game/Missions/MissionRails-DepotB",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 750
+  },
+  "Rails013a": {
+    "source": "/Game/Missions/MissionRails-DepotB",
+    "rewards": {
+      "/Game/Items/ItemTypes/Minables/Scrap": 6
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails013b": {
+    "source": "/Game/Missions/MissionRails-DepotB",
+    "rewards": {
+      "/Game/Items/ItemTypes/Collectibles/EXO_Chip_IT": 3
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails014": {
+    "source": "/Game/Missions/MissionRails-DepotB",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 2000
+  },
+  "Rails015": {
+    "source": "/Game/Missions/MissionRails-DepotC",
+    "rewards": {
+      "/Game/Vehicles/Rails/RailCar_Engine_Personal_ItemType": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails016": {
+    "source": "/Game/Missions/MissionRails-DepotC",
+    "rewards": {
+      "/Game/Items/ItemTypes/Missions/RiftAnchor_RailsC_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails017": {
+    "source": "/Game/Missions/MissionRails-DepotC",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T2": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails018a": {
+    "source": "/Game/Missions/MissionRails-DepotC",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 1000
+  },
+  "Rails018b": {
+    "source": "/Game/Missions/MissionRails-DepotC",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 1000
+  },
+  "Rails019": {
+    "source": "/Game/Missions/MissionRails-DepotC",
+    "rewards": {
+      "/Game/Vehicles/Rails/RailCar_ItemType": 2,
+      "/Game/Vehicles/Rails/RailPost_Station_ItemType": 1
+    },
+    "research_rewards": [
+      "/Game/Vehicles/Rails/RailPost_Station_ItemType"
+    ],
+    "byte_reward": 0
+  },
+  "Rails020a": {
+    "source": "/Game/Missions/MissionRails-DepotC",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/HydrazineJetpack_IT": 2,
+      "/Game/Items/ItemTypes/Intermediates/Fuel": 2
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/HydrazineJetpack_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Rails020b": {
+    "source": "/Game/Missions/MissionRails-DepotC",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Rails021": {
+    "source": "/Game/Missions/MissionRails-DepotC",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T2": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Schematic1Collect": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {
+      "/Game/Items/ItemTypes/Collectibles/EXO_Chip_IT": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/ExtraLargeResourceCanister_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Schematic2Collect": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Seat_Large_B": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Seat_Large_B"
+    ],
+    "byte_reward": 0
+  },
+  "Snails000": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {
+      "/Game/Items/Snails/MissionItems/Snails_RiftAnchor_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails001": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Power_Cells": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails002": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails003": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails004": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Filter": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails010": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Filter": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails011": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails020": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Snails021": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {
+      "/Game/Items/ItemTypes/Actuators/Actuator_Proximity_IT": 2,
+      "/Game/Items/ItemTypes/Components/Storage_Tall_T2_T1x24_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails030": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Snails040": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 2
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails041": {
+    "source": "/Game/Missions/MissionTrailhead05-Snails",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T2": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails100": {
+    "source": "/Game/Missions/MissionSnails-Sylva",
+    "rewards": {
+      "/Game/Items/Snails/MissionItems/TerrariumEmpty_Sylva_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails101": {
+    "source": "/Game/Missions/MissionSnails-Sylva",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Horn_T1-01_IT": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Horn_T1-01_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Snails102": {
+    "source": "/Game/Missions/MissionSnails-Sylva",
+    "rewards": {
+      "/Game/Items/Snails/TerrariumSnail_Sylva_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails103": {
+    "source": "/Game/Missions/MissionSnails-Sylva",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails200": {
+    "source": "/Game/Missions/MissionSnails-Desolo",
+    "rewards": {
+      "/Game/Items/Snails/MissionItems/TerrariumEmpty_Desolo_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails201": {
+    "source": "/Game/Missions/MissionSnails-Desolo",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails202": {
+    "source": "/Game/Missions/MissionSnails-Desolo",
+    "rewards": {
+      "/Game/Items/Snails/TerrariumSnail_Desolo_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails203": {
+    "source": "/Game/Missions/MissionSnails-Desolo",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails300": {
+    "source": "/Game/Missions/MissionSnails-Calidor",
+    "rewards": {
+      "/Game/Items/Snails/MissionItems/TerrariumEmpty_Calidor_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails301": {
+    "source": "/Game/Missions/MissionSnails-Calidor",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails302": {
+    "source": "/Game/Missions/MissionSnails-Calidor",
+    "rewards": {
+      "/Game/Items/Snails/TerrariumSnail_Calidor_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails303": {
+    "source": "/Game/Missions/MissionSnails-Calidor",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails400": {
+    "source": "/Game/Missions/MissionSnails-Vesania",
+    "rewards": {
+      "/Game/Items/Snails/MissionItems/TerrariumEmpty_Vesania_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails401": {
+    "source": "/Game/Missions/MissionSnails-Vesania",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails402": {
+    "source": "/Game/Missions/MissionSnails-Vesania",
+    "rewards": {
+      "/Game/Items/Snails/TerrariumSnail_Vesania_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails403": {
+    "source": "/Game/Missions/MissionSnails-Vesania",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails500": {
+    "source": "/Game/Missions/MissionSnails-Novus",
+    "rewards": {
+      "/Game/Items/Snails/MissionItems/TerrariumEmpty_Novus_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails501": {
+    "source": "/Game/Missions/MissionSnails-Novus",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails502": {
+    "source": "/Game/Missions/MissionSnails-Novus",
+    "rewards": {
+      "/Game/Items/Snails/TerrariumSnail_Novus_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails503": {
+    "source": "/Game/Missions/MissionSnails-Novus",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails600": {
+    "source": "/Game/Missions/MissionSnails-Glacio",
+    "rewards": {
+      "/Game/Items/Snails/MissionItems/TerrariumEmpty_Glacio_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails601": {
+    "source": "/Game/Missions/MissionSnails-Glacio",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails602": {
+    "source": "/Game/Missions/MissionSnails-Glacio",
+    "rewards": {
+      "/Game/Items/Snails/TerrariumSnail_Glacio_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails603": {
+    "source": "/Game/Missions/MissionSnails-Glacio",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails700": {
+    "source": "/Game/Missions/MissionSnails-Atrox",
+    "rewards": {
+      "/Game/Items/Snails/MissionItems/TerrariumEmpty_Atrox_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails701": {
+    "source": "/Game/Missions/MissionSnails-Atrox",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Snails702": {
+    "source": "/Game/Missions/MissionSnails-Atrox",
+    "rewards": {
+      "/Game/Items/Snails/TerrariumSnail_Atrox_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Snails703": {
+    "source": "/Game/Missions/MissionSnails-Atrox",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "ThankYouExpansion01": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1": {
+    "source": "/Game/Missions/MissionTrailhead01-Base",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/BreadboardPrinter_T1": 1,
+      "/Game/Items/ItemTypes/Components/Oxygenator_T2_Starter_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1": {
+    "source": "/Game/Missions/MissionTrailhead01-Base",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/TetherBundle": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Trailhead01_1.1.1.1": {
+    "source": "/Game/Missions/MissionTrailhead01-Base",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Breadboard_Tier3": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Breadboard_Tier3"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.1": {
+    "source": "/Game/Missions/PowerMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Battery": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Battery"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.1.1": {
+    "source": "/Game/Missions/PowerMissionPathData",
+    "rewards": {},
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/ExtenderBundle",
+      "/Game/Items/ItemTypes/Components/Splitter_3Way_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.1.1.1": {
+    "source": "/Game/Missions/PowerMissionPathData",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 1000
+  },
+  "Trailhead01_1.1.1.1.1.1.1.1": {
+    "source": "/Game/Missions/PowerMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Wind_Large_IT": 1,
+      "/Game/Items/ItemTypes/Solar_Large_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.1.1.1.1.1": {
+    "source": "/Game/Missions/PowerMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Battery_Large": 2,
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/StorageRack_Medium": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.1": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1,
+      "/Game/Items/ItemTypes/Components/Shelter_T2_IT": 1,
+      "/Game/Items/ItemTypes/Components/Thruster_Consumable": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.1.1": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RoverT2": 1,
+      "/Game/Items/ItemTypes/Components/Seat_Medium": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/RoverT2"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.1.1.1": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 2
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Shuttle"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.2": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {},
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Generator",
+      "/Game/Items/ItemTypes/FloodLight_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.2.1": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 1000
+  },
+  "Trailhead01_1.1.1.1.2.2.1.1": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/MediumGasCanister_IT": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/MediumGasCanister_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.2.1.1.1": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Thruster": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Thruster"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.2.1.1.2": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {},
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Oxygenator_T1"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.3": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RoverT2B": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/RoverT2B"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.3.1": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Shredder_T2": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Shredder_T2"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.2.3.1.1": {
+    "source": "/Game/Missions/CraftingAndExplorationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.3": {
+    "source": "/Game/Missions/ResearchMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Beacon": 2
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Beacon"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.3.1": {
+    "source": "/Game/Missions/ResearchMissionPathData",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Trailhead01_1.1.1.1.3.1.1": {
+    "source": "/Game/Missions/ResearchMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.3.1.1.1": {
+    "source": "/Game/Missions/ResearchMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.3.2": {
+    "source": "/Game/Missions/ResearchMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/TetherBundle": 3
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.3.2.1": {
+    "source": "/Game/Missions/ResearchMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RoverT2": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/RoverT2"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.3.3": {
+    "source": "/Game/Missions/ResearchMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Collectibles/EXO_Chip_IT": 3
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.4": {
+    "source": "/Game/Missions/AutomationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Platform_Long_T2x2_P6_IT": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Platform_Long_T2x2_P6_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1.1.4.1": {
+    "source": "/Game/Missions/AutomationMissionPathData",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Trailhead01_1.1.1.1.4.1.1": {
+    "source": "/Game/Missions/AutomationMissionPathData",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/LargeResourceCanister_IT": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1a": {
+    "source": "/Game/Missions/MissionTrailhead01-Base",
+    "rewards": {
+      "/Game/Items/ItemTypes/Minables/LiquidCanister": 1
+    },
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Trailhead01_1.1.1b": {
+    "source": "/Game/Missions/MissionTrailhead01-Base",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/Platform_Standard_T2x1_P4": 2,
+      "/Game/Items/ItemTypes/Components/StorageRack_Medium": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/Oxygenator_T2"
+    ],
+    "byte_reward": 0
+  },
+  "Trailhead01_1.1.1c": {
+    "source": "/Game/Missions/MissionTrailhead01-Base",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Trailhead01_1.1.1d": {
+    "source": "/Game/Missions/MissionTrailhead01-Base",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/MineralExtractor": 1
+    },
+    "research_rewards": [
+      "/Game/Items/ItemTypes/Components/MineralExtractor"
+    ],
+    "byte_reward": 0
+  },
+  "Vehicle1": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Vehicle10": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {
+      "/Game/Items/ItemTypes/Intermediates/Fuel": 2,
+      "/Game/Vehicles/VTOL/VTOL_IT": 1
+    },
+    "research_rewards": [
+      "/Game/Vehicles/VTOL/VTOL_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Vehicle2": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Vehicle3-1": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Vehicle3-2": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Vehicle4": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {
+      "/Game/Items/ItemTypes/Components/RTG_T1_IT": 1,
+      "/Game/Vehicles/Hoverboard_IT": 1
+    },
+    "research_rewards": [
+      "/Game/Vehicles/Hoverboard_IT"
+    ],
+    "byte_reward": 0
+  },
+  "Vehicle5": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Vehicle6": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "Vehicle7-1": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Vehicle7-2": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Vehicle8": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "Vehicle9": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 250
+  },
+  "VehicleGlobe1": {
+    "source": "/Game/Missions/MissionTrailhead04-Vehicle",
+    "rewards": {},
+    "research_rewards": [],
+    "byte_reward": 500
+  },
+  "XLPOIRiddle": {
+    "source": "/Game/Missions/MissionPreExpansion01",
+    "rewards": {
+      "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Harmless_Gasbag": 3
+    },
+    "research_rewards": [],
+    "byte_reward": 0
+  }
+}

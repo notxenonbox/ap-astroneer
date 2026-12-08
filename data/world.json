@@ -1,0 +1,3529 @@
+{
+  "metadata": {
+    "pak_path": "<GAME_DIR>/Astro/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+    "pak_version": 11,
+    "mount_point": "../../../",
+    "encrypted_index": false,
+    "total_entries": 46327,
+    "compression_methods_registered": [
+      "Zlib"
+    ],
+    "compression_stats": {
+      "None": 14973,
+      "Zlib": 31354
+    },
+    "encrypted_entries": 0,
+    "unsupported_compression_entries": 0
+  },
+  "planets": {
+    "pak_path": "Astro/Content/Globals/Astroneer_v1_ItemLists/Planets_v1.uasset",
+    "game_path": "/Game/Globals/Astroneer_v1_ItemLists/Planets_v1",
+    "compression": "Zlib",
+    "uncompressed_size": 2437,
+    "name_count": 39,
+    "references": [
+      "/Game/Items/ItemTypes/Intangibles/Planets/Arid",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Barren",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Exotic",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Exotic_Moon_IT",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Radiated",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Terran",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Tundra"
+    ],
+    "class_references": [
+      "Arid_C",
+      "Barren_C",
+      "Exotic_C",
+      "Exotic_Moon_IT_C",
+      "Radiated_C",
+      "Terran_C",
+      "Tundra_C"
+    ],
+    "names": [
+      "/Game/Globals/Astroneer_v1_ItemLists/Planets_v1",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Arid",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Barren",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Exotic",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Exotic_Moon_IT",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Radiated",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Terran",
+      "/Game/Items/ItemTypes/Intangibles/Planets/Tundra",
+      "/Script/Astro",
+      "/Script/CoreUObject",
+      "/Script/Engine",
+      "Arid_C",
+      "ArrayProperty",
+      "Barren_C",
+      "BlueprintGeneratedClass",
+      "Class",
+      "Default__Arid_C",
+      "Default__Barren_C",
+      "Default__BlueprintGeneratedClass",
+      "Default__Exotic_C",
+      "Default__Exotic_Moon_IT_C",
+      "Default__ItemList",
+      "Default__Planets_v1_C",
+      "Default__Radiated_C",
+      "Default__Terran_C",
+      "Default__Tundra_C",
+      "Engine",
+      "Exotic_C",
+      "Exotic_Moon_IT_C",
+      "ItemList",
+      "ItemTypes",
+      "None",
+      "Object",
+      "ObjectProperty",
+      "Package",
+      "Planets_v1_C",
+      "Radiated_C",
+      "Terran_C",
+      "Tundra_C"
+    ]
+  },
+  "wanderer_probes": {
+    "pak_path": "Astro/Content/Globals/Astroneer_v1_ItemLists/WandererProbes_v1.uasset",
+    "game_path": "/Game/Globals/Astroneer_v1_ItemLists/WandererProbes_v1",
+    "compression": "Zlib",
+    "uncompressed_size": 2636,
+    "name_count": 39,
+    "references": [
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_HST",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_KST",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_MX",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_NH",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_P1",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_Sputnik",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_Voy2"
+    ],
+    "class_references": [
+      "WandererProbe_HST_C",
+      "WandererProbe_KST_C",
+      "WandererProbe_MX_C",
+      "WandererProbe_NH_C",
+      "WandererProbe_P1_C",
+      "WandererProbe_Sputnik_C",
+      "WandererProbe_Voy2_C"
+    ],
+    "names": [
+      "/Game/Globals/Astroneer_v1_ItemLists/WandererProbes_v1",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_HST",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_KST",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_MX",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_NH",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_P1",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_Sputnik",
+      "/Game/Items/ItemTypes/WandererProbes/WandererProbe_Voy2",
+      "/Script/Astro",
+      "/Script/CoreUObject",
+      "/Script/Engine",
+      "ArrayProperty",
+      "BlueprintGeneratedClass",
+      "Class",
+      "Default__BlueprintGeneratedClass",
+      "Default__ItemList",
+      "Default__WandererProbe_HST_C",
+      "Default__WandererProbe_KST_C",
+      "Default__WandererProbe_MX_C",
+      "Default__WandererProbe_NH_C",
+      "Default__WandererProbe_P1_C",
+      "Default__WandererProbe_Sputnik_C",
+      "Default__WandererProbe_Voy2_C",
+      "Default__WandererProbes_v1_C",
+      "Engine",
+      "ItemList",
+      "ItemTypes",
+      "None",
+      "Object",
+      "ObjectProperty",
+      "Package",
+      "WandererProbe_HST_C",
+      "WandererProbe_KST_C",
+      "WandererProbe_MX_C",
+      "WandererProbe_NH_C",
+      "WandererProbe_P1_C",
+      "WandererProbe_Sputnik_C",
+      "WandererProbe_Voy2_C",
+      "WandererProbes_v1_C"
+    ]
+  },
+  "maps": [
+    {
+      "name": "EmptyLobby",
+      "pak_path": "Astro/Content/Maps/EmptyLobby.umap",
+      "game_path": "/Game/Maps/EmptyLobby",
+      "compression": "Zlib",
+      "compressed_size": 975,
+      "uncompressed_size": 2345
+    },
+    {
+      "name": "LoadingTransition",
+      "pak_path": "Astro/Content/Maps/LoadingTransition.umap",
+      "game_path": "/Game/Maps/LoadingTransition",
+      "compression": "Zlib",
+      "compressed_size": 821,
+      "uncompressed_size": 1994
+    },
+    {
+      "name": "Staging",
+      "pak_path": "Astro/Content/Maps/Staging.umap",
+      "game_path": "/Game/Maps/Staging",
+      "compression": "Zlib",
+      "compressed_size": 23693,
+      "uncompressed_size": 90042
+    },
+    {
+      "name": "Staging_T2",
+      "pak_path": "Astro/Content/Maps/Staging_T2.umap",
+      "game_path": "/Game/Maps/Staging_T2",
+      "compression": "Zlib",
+      "compressed_size": 98659,
+      "uncompressed_size": 596026
+    },
+    {
+      "name": "Staging_T2_PackedPlanets_Switch",
+      "pak_path": "Astro/Content/Maps/Staging_T2_PackedPlanets_Switch.umap",
+      "game_path": "/Game/Maps/Staging_T2_PackedPlanets_Switch",
+      "compression": "Zlib",
+      "compressed_size": 98648,
+      "uncompressed_size": 596234
+    },
+    {
+      "name": "U32_Expansion",
+      "pak_path": "Astro/Content/U32_Expansion/U32_Expansion.umap",
+      "game_path": "/Game/U32_Expansion/U32_Expansion",
+      "compression": "Zlib",
+      "compressed_size": 36405,
+      "uncompressed_size": 172154
+    }
+  ],
+  "gateways_and_chambers": {
+    "total_matching_uassets": 426,
+    "gameplay_uassets_count": 243,
+    "key_assets": {
+      "Astro_Gates_GameState_Instance": {
+        "pak_path": "Astro/Content/Globals/Astro_Gates_GameState_Instance.uasset",
+        "game_path": "/Game/Globals/Astro_Gates_GameState_Instance",
+        "compression": "Zlib",
+        "uncompressed_size": 11378,
+        "name_count": 188,
+        "references": [
+          "/Game/Globals/ActorSanitizationLists/AnniversaryLTE_NonPersistantActorClasses",
+          "/Game/Globals/ActorSanitizationLists/NonPersistentActorClasses",
+          "/Game/Globals/ActorSanitizationLists/Rails007b_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails013a_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails013b_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails020a_placements",
+          "/Game/Items/Nuggets/ResourceNuggetFlecks"
+        ],
+        "class_references": [
+          "ResourceNuggetFlecks_C"
+        ],
+        "names": [
+          "/Game/Globals/ActorSanitizationLists/AnniversaryLTE_NonPersistantActorClasses",
+          "/Game/Globals/ActorSanitizationLists/NonPersistentActorClasses",
+          "/Game/Globals/ActorSanitizationLists/Rails007b_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails013a_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails013b_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails020a_placements",
+          "/Game/Globals/Astro_Gates_GameState_Instance",
+          "/Game/Items/Nuggets/ResourceNuggetFlecks",
+          "/Script/Astro",
+          "/Script/CoreUObject",
+          "/Script/Engine",
+          "Actor",
+          "ActorClassList",
+          "ActorEntityLinkComponent",
+          "ActuatorQueue",
+          "Add_IntInt",
+          "AllNodes",
+          "AnniversaryLTE_NonPersistantActorClasses",
+          "Array_Get",
+          "Array_Length",
+          "ArrayProperty",
+          "Astro_Gates_GameState_Instance_C",
+          "AstroGameInstance",
+          "AstroGameMenuStatics",
+          "AstroGameState",
+          "AstroMissionActivatedDelegate__DelegateSignature",
+          "AstroMissionsManager",
+          "AstropediaAssetManager",
+          "AstroStatics",
+          "AuthorityRaiseMissionEvent",
+          "BlueprintGeneratedClass",
+          "BooleanAND",
+          "BooleanOR",
+          "BoolProperty",
+          "ByteProperty",
+          "CallFunc_Add_IntInt_ReturnValue",
+          "CallFunc_Array_Get_Item",
+          "CallFunc_Array_Length_ReturnValue",
+          "CallFunc_BooleanAND_ReturnValue",
+          "CallFunc_BooleanOR_ReturnValue",
+          "CallFunc_EqualEqual_ByteByte_ReturnValue",
+          "CallFunc_EqualEqual_NameName_ReturnValue",
+          "CallFunc_GetAllActorsOfClass_OutActors",
+          "CallFunc_GetAstroMissionsManager_ReturnValue",
+          "CallFunc_GetGameInstance_ReturnValue",
+          "CallFunc_GetGameState_ReturnValue",
+          "CallFunc_GetMissionIsActive_ReturnValue",
+          "CallFunc_GetMissionIsComplete_ReturnValue",
+          "CallFunc_GetPlanetVirusProtectionKitState_ReturnValue",
+          "CallFunc_GetSanitizePartialNuggets_ReturnValue",
+          "CallFunc_GreaterEqual_IntInt_ReturnValue",
+          "CallFunc_HasAuthority_ReturnValue",
+          "CallFunc_IsCreativeMode_ReturnValue",
+          "CallFunc_IsFull_ReturnValue",
+          "CallFunc_Less_IntInt_ReturnValue",
+          "CallFunc_MissionsAreDisabled_ReturnValue",
+          "CallFunc_Not_PreBool_ReturnValue",
+          "CallFunc_TryGetCurrentGameMenuContext_OutCurrentMenuContext",
+          "CallFunc_TryGetCurrentGameMenuContext_ReturnValue",
+          "Class",
+          "ClickableComponent",
+          "ComponentClass",
+          "ComponentTemplate",
+          "Default__Astro_Gates_GameState_Instance_C",
+          "Default__BlueprintGeneratedClass",
+          "Default__Function",
+          "Default__GatesGameState",
+          "Default__KismetArrayLibrary",
+          "Default__ResourceNuggetFlecks_C",
+          "Default__SceneComponent",
+          "Default__SCS_Node",
+          "Default__SimpleConstructionScript",
+          "DefaultSceneRoot",
+          "DefaultSceneRoot_GEN_VARIABLE",
+          "DefaultSceneRootNode",
+          "DelegateFunction",
+          "DelegateProperty",
+          "DestroyAllPartialNuggets",
+          "EAstroGameMenuContext",
+          "enable",
+          "EnableSignal__DelegateSignature",
+          "EntityLink",
+          "EntityLinkComponent",
+          "EntryPoint",
+          "Enum",
+          "EnumProperty",
+          "EqualEqual_ByteByte",
+          "EqualEqual_NameName",
+          "ExecuteUbergraph_Astro_Gates_GameState_Instance",
+          "Function",
+          "Game",
+          "GameplayStatics",
+          "GameRewardState",
+          "GatesGameState",
+          "GetAllActorsOfClass",
+          "GetAstroMissionsManager",
+          "GetGameInstance",
+          "GetGameState",
+          "GetMissionIsActive",
+          "GetMissionIsComplete",
+          "GetPlanetVirusProtectionKitState",
+          "GetSanitizePartialNuggets",
+          "GlitchwalkersStartingMissionID",
+          "Gravity",
+          "GreaterEqual_IntInt",
+          "Guid",
+          "Hack006",
+          "HasAuthority",
+          "InternalVariableName",
+          "IntProperty",
+          "IsCreativeMode",
+          "IsFull",
+          "IsRootKitInstalled",
+          "Item",
+          "ItemClickableComponent",
+          "ItemComponent",
+          "K2_DestroyActor",
+          "K2Node_CreateDelegate_OutputDelegate",
+          "K2Node_CustomEvent_enable",
+          "K2Node_CustomEvent_missionId",
+          "K2Node_DynamicCast_AsResource_Nugget_Flecks",
+          "K2Node_DynamicCast_bSuccess",
+          "KismetArrayLibrary",
+          "KismetMathLibrary",
+          "Less_IntInt",
+          "LTEClasses",
+          "MapProperty",
+          "MegastructureManager",
+          "missionId",
+          "MissionIdToObjectPlacementMap",
+          "MissionsAreDisabled",
+          "NameProperty",
+          "None",
+          "NonPersistantActorClasses",
+          "NonPersistentActorClasses",
+          "Not_PreBool",
+          "Object",
+          "ObjectProperty",
+          "OnCreativeModeEnabled",
+          "OnCreativeModeEnabledChanged",
+          "OnMissionActivated",
+          "OnVirusProtectionStateUpdated",
+          "OnVirusProtectionUpdated",
+          "Package",
+          "PhysicalItem",
+          "PhysicalResource",
+          "PlanetId",
+          "PlanetVirusProtectionKitState",
+          "PointerToUberGraphFrame",
+          "PrimaryRewardSystem",
+          "ProceduralStateComponent",
+          "Rails007b_Placements",
+          "Rails013a_Placements",
+          "Rails013b_Placements",
+          "Rails020a_placements",
+          "ReceiveBeginPlay",
+          "ResourceNuggetBaseClass",
+          "ResourceNuggetFlecks_C",
+          "RewardState",
+          "RewardSystem",
+          "Root",
+          "RootNodes",
+          "SceneComponent",
+          "ScriptStruct",
+          "SCS_Node",
+          "SetSanitizePartialNuggets",
+          "SetStormsMissionBlocked",
+          "SimpleConstructionScript",
+          "SlotsComponent",
+          "StaticMesh_GEN_VARIABLE",
+          "StaticMeshComponent",
+          "StormIDToVirusProtectionStateTable",
+          "StrProperty",
+          "StructProperty",
+          "Temp_int_Array_Index_Variable",
+          "Temp_int_Loop_Counter_Variable",
+          "Terrain Physics",
+          "TerrainPhysicsComponent",
+          "TooltipComponent",
+          "TryGetCurrentGameMenuContext",
+          "UberGraphFrame",
+          "UberGraphFunction",
+          "UnderlyingType",
+          "VariableGuid",
+          "VirusProtectionKitState",
+          "VirusProtectionLevel",
+          "VirusProtectionStateUpdated__DelegateSignature",
+          "WorldGravity"
+        ]
+      }
+    },
+    "gameplay_assets": [
+      {
+        "name": "Gateway_Station_Dummy",
+        "pak_path": "Astro/Content/Cinematics/Sequences/Outro/Gateway_Station_Dummy.uasset",
+        "game_path": "/Game/Cinematics/Sequences/Outro/Gateway_Station_Dummy",
+        "compression": "Zlib",
+        "name_count": 362,
+        "references": [
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/gate_chamber_skeleton_puzzle",
+          "/Game/Animations/GateTech/GateStation/GateStation_AnimBP",
+          "/Game/Animations/GateTech/GateStation/GateStation_skinned",
+          "/Game/Camera/PlanetGamepadSelectRig",
+          "/Game/Camera/PlanetRig",
+          "/Game/Exploration/Planet_Marker_NoPlatform",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Arid",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Exotic",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_ExoticMoon",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Radiated",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Terran",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_TerranMoon",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Tundra",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Arid",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Exotic",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_ExoticMoon",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Radiated",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Terran",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_TerranMoon",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Tundra",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_door",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step1",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step2",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step3",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_tunnel",
+          "/Game/Models/GateTech/gate_station_arch_01",
+          "/Game/Models/GateTech/gate_station_arch_02",
+          "/Game/Models/GateTech/gate_station_arch_03",
+          "/Game/Models/GateTech/gate_station_arch_04",
+          "/Game/Models/GateTech/gate_station_arch_05",
+          "/Game/Models/GateTech/gate_station_arch_06",
+          "/Game/Models/GateTech/gate_station_arch_07",
+          "/Game/Models/GateTech/gate_station_key_plinth",
+          "/Game/Models/GateTech/gate_station_platform_landing",
+          "/Game/Models/GateTech/gate_station_platform_teleporter",
+          "/Game/Models/GateTech/gate_station_platforms_sockets",
+          "/Game/Models/GateTech/gate_station_ring_01",
+          "/Game/Models/GateTech/gate_station_ring_02",
+          "/Game/Models/GateTech/gate_station_ring_03",
+          "/Game/Models/GateTech/gate_station_ring_04",
+          "/Game/Models/GateTech/gate_station_ring_05",
+          "/Game/Models/GateTech/gate_station_ring_06",
+          "/Game/Models/GateTech/gate_station_ring_07",
+          "/Game/Models/GateTech/gate_station_spiral",
+          "/Game/Models/GateTech/gate_station_structure",
+          "/Game/Models/GateTech/gate_station_wall",
+          "/Game/Slots/ChassisSlots/Resource_2Slot_GateTech"
+        ]
+      },
+      {
+        "name": "Gateway_Station_Heart_dummy",
+        "pak_path": "Astro/Content/Cinematics/Sequences/Outro/Gateway_Station_Heart_dummy.uasset",
+        "game_path": "/Game/Cinematics/Sequences/Outro/Gateway_Station_Heart_dummy",
+        "compression": "Zlib",
+        "name_count": 43,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_control_panel"
+        ]
+      },
+      {
+        "name": "MI_Gate_Portal_SunRoom",
+        "pak_path": "Astro/Content/Developers/matt/ChronosTest/MI_Gate_Portal_SunRoom.uasset",
+        "game_path": "/Game/Developers/matt/ChronosTest/MI_Gate_Portal_SunRoom",
+        "compression": "Zlib",
+        "name_count": 78,
+        "references": [
+          "/Game/Effects/Shared/Textures/t_noise_flames",
+          "/Game/Materials/GateTech/M_Gate_Portal",
+          "/Game/Particles/Textures/t_perlinflow",
+          "/Game/Scenarios/Content/Beryl/SSS_Beryl",
+          "/Game/Textures/T_sacred_pattern_mask",
+          "/Game/Textures/thruster_exhaust"
+        ]
+      },
+      {
+        "name": "Chamber_Base",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/Chamber_Base.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/Chamber_Base",
+        "compression": "Zlib",
+        "name_count": 384,
+        "references": [
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/gate_chamber_puzzle_teleport",
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/gate_chamber_skeleton_puzzle",
+          "/Game/Developers/Spencer/Test_Materials/MT_Panning_Triangle_Inst",
+          "/Game/Developers/samanthak/Collections/GatewayDev/MAT_Power_Lines_LowPower_Inst",
+          "/Game/Developers/samanthak/Collections/GatewayDev/MT_Panning_Solid_Light_TEST_Inst",
+          "/Game/Developers/samanthak/Collections/GatewayDev/ProximityEvent_PositionRadius",
+          "/Game/Developers/samanthak/Collections/GatewayDev/ProximityEvent_ScaleRadius",
+          "/Game/Models/GateTech/gate_chamber_001_eneregy_beacon",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_door",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_socket",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step1",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step2",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step3",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_tunnel",
+          "/Game/Models/GateTech/gate_chamber_001_shell_a",
+          "/Game/Slots/PowerSlot_StreamingCable"
+        ]
+      },
+      {
+        "name": "Chamber_Puzzle_Arid_Easy_01",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Arid_Easy_01.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Arid_Easy_01",
+        "compression": "Zlib",
+        "name_count": 113,
+        "references": [
+          "/Game/Developers/samanthak/Collections/GatewayDev/Chamber_Base"
+        ]
+      },
+      {
+        "name": "Chamber_Puzzle_Barren_Easy_01",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Barren_Easy_01.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Barren_Easy_01",
+        "compression": "Zlib",
+        "name_count": 113,
+        "references": [
+          "/Game/Developers/samanthak/Collections/GatewayDev/Chamber_Base"
+        ]
+      },
+      {
+        "name": "Chamber_Puzzle_Exotic_Easy_01",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Exotic_Easy_01.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Exotic_Easy_01",
+        "compression": "Zlib",
+        "name_count": 233,
+        "references": [
+          "/Game/Developers/Spencer/Test_Materials/MT_Panning_Triangle_Inst",
+          "/Game/Developers/samanthak/Collections/GatewayDev/MAT_Power_Lines_LowPower_Inst",
+          "/Game/Developers/samanthak/Collections/GatewayDev/MT_Panning_Solid_Light_TEST_Inst",
+          "/Game/Models/GateTech/gate_chamber_001_shell_a",
+          "/Game/Slots/PowerSlot_StreamingCable"
+        ]
+      },
+      {
+        "name": "Chamber_Puzzle_Radiated_Easy_01",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Radiated_Easy_01.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Radiated_Easy_01",
+        "compression": "Zlib",
+        "name_count": 233,
+        "references": [
+          "/Game/Developers/Spencer/Test_Materials/MT_Panning_Triangle_Inst",
+          "/Game/Developers/samanthak/Collections/GatewayDev/MAT_Power_Lines_LowPower_Inst",
+          "/Game/Developers/samanthak/Collections/GatewayDev/MT_Panning_Solid_Light_TEST_Inst",
+          "/Game/Models/GateTech/gate_chamber_001_shell_a",
+          "/Game/Slots/PowerSlot_StreamingCable"
+        ]
+      },
+      {
+        "name": "Chamber_Puzzle_Tundra_Easy_01",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Tundra_Easy_01.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/Chamber_Puzzle_Tundra_Easy_01",
+        "compression": "Zlib",
+        "name_count": 113,
+        "references": [
+          "/Game/Developers/samanthak/Collections/GatewayDev/Chamber_Base"
+        ]
+      },
+      {
+        "name": "MAT_Power_Lines_LowPower_Inst",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/MAT_Power_Lines_LowPower_Inst.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/MAT_Power_Lines_LowPower_Inst",
+        "compression": "None",
+        "name_count": 48,
+        "references": [
+          "/Game/Developers/Spencer/Test_Materials/MAT_Power_Lines",
+          "/Game/Effects/Shared/Textures/t_noise_flames",
+          "/Game/Particles/Textures/t_perlinflow"
+        ]
+      },
+      {
+        "name": "MT_Panning_Solid_Light_TEST",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/MT_Panning_Solid_Light_TEST.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/MT_Panning_Solid_Light_TEST",
+        "compression": "None",
+        "name_count": 30,
+        "references": [
+          "/Game/Textures/thruster_exhaust"
+        ]
+      },
+      {
+        "name": "MT_Panning_Solid_Light_TEST_Inst",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/MT_Panning_Solid_Light_TEST_Inst.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/MT_Panning_Solid_Light_TEST_Inst",
+        "compression": "None",
+        "name_count": 45,
+        "references": [
+          "/Game/Developers/samanthak/Collections/GatewayDev/MT_Panning_Solid_Light_TEST",
+          "/Game/Textures/thruster_exhaust"
+        ]
+      },
+      {
+        "name": "ProximityEvent_PositionRadius",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/ProximityEvent_PositionRadius.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/ProximityEvent_PositionRadius",
+        "compression": "None",
+        "name_count": 15,
+        "references": []
+      },
+      {
+        "name": "ProximityEvent_ScaleRadius",
+        "pak_path": "Astro/Content/Developers/samanthak/Collections/GatewayDev/ProximityEvent_ScaleRadius.uasset",
+        "game_path": "/Game/Developers/samanthak/Collections/GatewayDev/ProximityEvent_ScaleRadius",
+        "compression": "None",
+        "name_count": 15,
+        "references": []
+      },
+      {
+        "name": "PS_StarField",
+        "pak_path": "Astro/Content/Effects/ParticleSystems/Gates/PS_StarField.uasset",
+        "game_path": "/Game/Effects/ParticleSystems/Gates/PS_StarField",
+        "compression": "Zlib",
+        "name_count": 156,
+        "references": [
+          "/Game/Effects/Shared/Materials/M_FakeLitStar"
+        ]
+      },
+      {
+        "name": "PS_StarField_2",
+        "pak_path": "Astro/Content/Effects/ParticleSystems/Gates/PS_StarField_2.uasset",
+        "game_path": "/Game/Effects/ParticleSystems/Gates/PS_StarField_2",
+        "compression": "Zlib",
+        "name_count": 116,
+        "references": [
+          "/Game/Effects/ParticleSystems/Chronos/M_BasicUnlitParticle",
+          "/Game/Effects/ParticleSystems/Chronos/gate_fx_pyramid_shard",
+          "/Game/Effects/ParticleSystems/Gates/PS_StarField"
+        ]
+      },
+      {
+        "name": "PS_StarField_Band",
+        "pak_path": "Astro/Content/Effects/ParticleSystems/Gates/PS_StarField_Band.uasset",
+        "game_path": "/Game/Effects/ParticleSystems/Gates/PS_StarField_Band",
+        "compression": "Zlib",
+        "name_count": 162,
+        "references": [
+          "/Game/Effects/Shared/Materials/M_FakeLitStar"
+        ]
+      },
+      {
+        "name": "Astro_GW_Gates_GameState_Instance",
+        "pak_path": "Astro/Content/Globals/Astro_GW_Gates_GameState_Instance.uasset",
+        "game_path": "/Game/Globals/Astro_GW_Gates_GameState_Instance",
+        "compression": "Zlib",
+        "name_count": 137,
+        "references": [
+          "/Game/Globals/ActorSanitizationLists/AnniversaryLTE_NonPersistantActorClasses",
+          "/Game/Globals/ActorSanitizationLists/NonPersistentActorClasses",
+          "/Game/Globals/ActorSanitizationLists/Rails007b_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails013a_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails013b_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails020a_placements",
+          "/Game/Items/Nuggets/ResourceNuggetFlecks"
+        ]
+      },
+      {
+        "name": "Astro_Gates_GameMode_Instance",
+        "pak_path": "Astro/Content/Globals/Astro_Gates_GameMode_Instance.uasset",
+        "game_path": "/Game/Globals/Astro_Gates_GameMode_Instance",
+        "compression": "Zlib",
+        "name_count": 265,
+        "references": [
+          "/Game/Character/DesignAstro",
+          "/Game/CreativeModeForceKnownItemList",
+          "/Game/Globals/AstroCustomGameSettingsTagsDatabase",
+          "/Game/Globals/Astro_Gates_GameState_Instance",
+          "/Game/Globals/CGMModifierCategoryDefaultValuesDatabase",
+          "/Game/Globals/PlayControllerInstance",
+          "/Game/InitialUnlocks_Generous",
+          "/Game/Items/ItemTypes/BaseGameInitialKnownItemList",
+          "/Game/Maps/Staging_T2_PackedPlanets_Switch",
+          "/Game/Maps/Staging_T2_PackedPlanets_Switch.Staging_T2_PackedPlanets_Switch",
+          "/Game/U32_Expansion/U32_Expansion",
+          "/Game/U32_Expansion/U32_Expansion.U32_Expansion",
+          "/Game/UI/HUDInstance"
+        ]
+      },
+      {
+        "name": "Astro_Gates_GameState_Instance",
+        "pak_path": "Astro/Content/Globals/Astro_Gates_GameState_Instance.uasset",
+        "game_path": "/Game/Globals/Astro_Gates_GameState_Instance",
+        "compression": "Zlib",
+        "name_count": 188,
+        "references": [
+          "/Game/Globals/ActorSanitizationLists/AnniversaryLTE_NonPersistantActorClasses",
+          "/Game/Globals/ActorSanitizationLists/NonPersistentActorClasses",
+          "/Game/Globals/ActorSanitizationLists/Rails007b_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails013a_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails013b_Placements",
+          "/Game/Globals/ActorSanitizationLists/Rails020a_placements",
+          "/Game/Items/Nuggets/ResourceNuggetFlecks"
+        ]
+      },
+      {
+        "name": "ChamberIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/ChamberIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/ChamberIndicatorDefinition",
+        "compression": "None",
+        "name_count": 35,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_control_panel_chamber",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Gate/ui_icon_gate_chamber"
+        ]
+      },
+      {
+        "name": "AridEngineIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/EngineDefinitions/AridEngineIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/EngineDefinitions/AridEngineIndicatorDefinition",
+        "compression": "None",
+        "name_count": 32,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_control_panel_engine",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_07"
+        ]
+      },
+      {
+        "name": "ExoticEngineIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/EngineDefinitions/ExoticEngineIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/EngineDefinitions/ExoticEngineIndicatorDefinition",
+        "compression": "None",
+        "name_count": 32,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_control_panel_engine",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_06"
+        ]
+      },
+      {
+        "name": "ExoticMoonEngineIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/EngineDefinitions/ExoticMoonEngineIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/EngineDefinitions/ExoticMoonEngineIndicatorDefinition",
+        "compression": "None",
+        "name_count": 32,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_control_panel_engine",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_05"
+        ]
+      },
+      {
+        "name": "GlitchPlanetEngineIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/EngineDefinitions/GlitchPlanetEngineIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/EngineDefinitions/GlitchPlanetEngineIndicatorDefinition",
+        "compression": "None",
+        "name_count": 32,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_control_panel_engine",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_08"
+        ]
+      },
+      {
+        "name": "RadiatedEngineIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/EngineDefinitions/RadiatedEngineIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/EngineDefinitions/RadiatedEngineIndicatorDefinition",
+        "compression": "None",
+        "name_count": 32,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_control_panel_engine",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_04"
+        ]
+      },
+      {
+        "name": "TerranEngineIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/EngineDefinitions/TerranEngineIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/EngineDefinitions/TerranEngineIndicatorDefinition",
+        "compression": "None",
+        "name_count": 32,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_control_panel_engine",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_01"
+        ]
+      },
+      {
+        "name": "TerranMoonEngineIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/EngineDefinitions/TerranMoonEngineIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/EngineDefinitions/TerranMoonEngineIndicatorDefinition",
+        "compression": "None",
+        "name_count": 32,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_control_panel_engine",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_02"
+        ]
+      },
+      {
+        "name": "TundraEngineIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/EngineDefinitions/TundraEngineIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/EngineDefinitions/TundraEngineIndicatorDefinition",
+        "compression": "None",
+        "name_count": 32,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_control_panel_engine",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_03"
+        ]
+      },
+      {
+        "name": "AridGateObjectDefinitions",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/GateObjectDefinitions/AridGateObjectDefinitions.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/AridGateObjectDefinitions",
+        "compression": "Zlib",
+        "name_count": 29,
+        "references": [
+          "/Game/Globals/GateObjectIndicators/ChamberIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/EngineDefinitions/AridEngineIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/PlanetDefinitions/AridPlanetIndicatorDefinition",
+          "/Game/Models/GateTech/gate_control_panel_planet"
+        ]
+      },
+      {
+        "name": "ExoticGateObjectDefinitions",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/GateObjectDefinitions/ExoticGateObjectDefinitions.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/ExoticGateObjectDefinitions",
+        "compression": "Zlib",
+        "name_count": 29,
+        "references": [
+          "/Game/Globals/GateObjectIndicators/ChamberIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/EngineDefinitions/ExoticEngineIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/PlanetDefinitions/ExoticPlanetIndicatorDefinition",
+          "/Game/Models/GateTech/gate_control_panel_planet"
+        ]
+      },
+      {
+        "name": "ExoticMoonGateObjectDefinitions",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/GateObjectDefinitions/ExoticMoonGateObjectDefinitions.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/ExoticMoonGateObjectDefinitions",
+        "compression": "Zlib",
+        "name_count": 29,
+        "references": [
+          "/Game/Globals/GateObjectIndicators/ChamberIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/EngineDefinitions/ExoticMoonEngineIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/PlanetDefinitions/ExoticMoonPlanetIndicatorDefinition",
+          "/Game/Models/GateTech/gate_control_panel_planet"
+        ]
+      },
+      {
+        "name": "GlitchPlanetGateObjectDefinitions",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/GateObjectDefinitions/GlitchPlanetGateObjectDefinitions.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/GlitchPlanetGateObjectDefinitions",
+        "compression": "Zlib",
+        "name_count": 29,
+        "references": [
+          "/Game/Globals/GateObjectIndicators/ChamberIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/EngineDefinitions/GlitchPlanetEngineIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/PlanetDefinitions/GlitchPlanetPlanetIndicatorDefinition",
+          "/Game/Models/GateTech/gate_control_panel_planet"
+        ]
+      },
+      {
+        "name": "RadiatedGateObjectDefinitions",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/GateObjectDefinitions/RadiatedGateObjectDefinitions.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/RadiatedGateObjectDefinitions",
+        "compression": "Zlib",
+        "name_count": 29,
+        "references": [
+          "/Game/Globals/GateObjectIndicators/ChamberIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/EngineDefinitions/RadiatedEngineIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/PlanetDefinitions/RadiatedPlanetIndicatorDefinition",
+          "/Game/Models/GateTech/gate_control_panel_planet"
+        ]
+      },
+      {
+        "name": "StationGateObjectIndicatorDefinitions",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/GateObjectDefinitions/StationGateObjectIndicatorDefinitions.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/StationGateObjectIndicatorDefinitions",
+        "compression": "None",
+        "name_count": 26,
+        "references": [
+          "/Game/Globals/GateObjectIndicators/StationEngineViewIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/StationIndicatorDefinition",
+          "/Game/Models/GateTech/gate_control_panel_sun"
+        ]
+      },
+      {
+        "name": "TerranGateObjectDefinitions",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/GateObjectDefinitions/TerranGateObjectDefinitions.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/TerranGateObjectDefinitions",
+        "compression": "Zlib",
+        "name_count": 29,
+        "references": [
+          "/Game/Globals/GateObjectIndicators/ChamberIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/EngineDefinitions/TerranEngineIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/PlanetDefinitions/TerranPlanetIndicatorDefinition",
+          "/Game/Models/GateTech/gate_control_panel_planet"
+        ]
+      },
+      {
+        "name": "TerranMoonGateObjectDefinitions",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/GateObjectDefinitions/TerranMoonGateObjectDefinitions.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/TerranMoonGateObjectDefinitions",
+        "compression": "Zlib",
+        "name_count": 29,
+        "references": [
+          "/Game/Globals/GateObjectIndicators/ChamberIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/EngineDefinitions/TerranMoonEngineIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/PlanetDefinitions/TerranMoonPlanetIndicatorDefinition",
+          "/Game/Models/GateTech/gate_control_panel_planet"
+        ]
+      },
+      {
+        "name": "TundraGateObjectDefinitions",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/GateObjectDefinitions/TundraGateObjectDefinitions.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/TundraGateObjectDefinitions",
+        "compression": "Zlib",
+        "name_count": 29,
+        "references": [
+          "/Game/Globals/GateObjectIndicators/ChamberIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/EngineDefinitions/TundraEngineIndicatorDefinition",
+          "/Game/Globals/GateObjectIndicators/PlanetDefinitions/TundraPlanetIndicatorDefinition",
+          "/Game/Models/GateTech/gate_control_panel_planet"
+        ]
+      },
+      {
+        "name": "AridPlanetIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/PlanetDefinitions/AridPlanetIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/PlanetDefinitions/AridPlanetIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 39,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet_Inert",
+          "/Game/Models/GateTech/gate_control_panel_planet",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_07"
+        ]
+      },
+      {
+        "name": "ExoticMoonPlanetIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/PlanetDefinitions/ExoticMoonPlanetIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/PlanetDefinitions/ExoticMoonPlanetIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 39,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet_Inert",
+          "/Game/Models/GateTech/gate_control_panel_planet",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_05"
+        ]
+      },
+      {
+        "name": "ExoticPlanetIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/PlanetDefinitions/ExoticPlanetIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/PlanetDefinitions/ExoticPlanetIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 39,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet_Inert",
+          "/Game/Models/GateTech/gate_control_panel_planet",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_06"
+        ]
+      },
+      {
+        "name": "GlitchPlanetPlanetIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/PlanetDefinitions/GlitchPlanetPlanetIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/PlanetDefinitions/GlitchPlanetPlanetIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 39,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet_Inert",
+          "/Game/Models/GateTech/gate_control_panel_planet",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_01"
+        ]
+      },
+      {
+        "name": "RadiatedPlanetIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/PlanetDefinitions/RadiatedPlanetIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/PlanetDefinitions/RadiatedPlanetIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 39,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet_Inert",
+          "/Game/Models/GateTech/gate_control_panel_planet",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_04"
+        ]
+      },
+      {
+        "name": "TerranMoonPlanetIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/PlanetDefinitions/TerranMoonPlanetIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/PlanetDefinitions/TerranMoonPlanetIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 39,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet_Inert",
+          "/Game/Models/GateTech/gate_control_panel_planet",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_02"
+        ]
+      },
+      {
+        "name": "TerranPlanetIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/PlanetDefinitions/TerranPlanetIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/PlanetDefinitions/TerranPlanetIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 39,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet_Inert",
+          "/Game/Models/GateTech/gate_control_panel_planet",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_01"
+        ]
+      },
+      {
+        "name": "TundraPlanetIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/PlanetDefinitions/TundraPlanetIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/PlanetDefinitions/TundraPlanetIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 39,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet",
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet_Inert",
+          "/Game/Models/GateTech/gate_control_panel_planet",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Glyphs/ui_icon_gate_glyph_03"
+        ]
+      },
+      {
+        "name": "StationEngineViewIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/StationEngineViewIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/StationEngineViewIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 42,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Dim",
+          "/Game/Models/GateTech/gate_control_panel_station",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Gate/ui_icon_gate_station"
+        ]
+      },
+      {
+        "name": "StationIndicatorDefinition",
+        "pak_path": "Astro/Content/Globals/GateObjectIndicators/StationIndicatorDefinition.uasset",
+        "game_path": "/Game/Globals/GateObjectIndicators/StationIndicatorDefinition",
+        "compression": "Zlib",
+        "name_count": 44,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Dim",
+          "/Game/Models/GateTech/gate_control_panel_station",
+          "/Game/UI/Textures/ControlPanels/UI_Panel_Background_Radius",
+          "/Game/UI/Textures/Icons/Gate/ui_icon_gate_station"
+        ]
+      },
+      {
+        "name": "GatewayKeys",
+        "pak_path": "Astro/Content/Globals/ResourceLists/GatewayKeys.uasset",
+        "game_path": "/Game/Globals/ResourceLists/GatewayKeys",
+        "compression": "Zlib",
+        "name_count": 39,
+        "references": [
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Arid",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Exotic",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_ExoticMoon",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Radiated",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Terran",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_TerranMoon",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Tundra"
+        ]
+      },
+      {
+        "name": "GateTech",
+        "pak_path": "Astro/Content/Globals/StringTables/GateTech.uasset",
+        "game_path": "/Game/Globals/StringTables/GateTech",
+        "compression": "None",
+        "name_count": 9,
+        "references": []
+      },
+      {
+        "name": "ActorResearchChamber",
+        "pak_path": "Astro/Content/Items/DestructionItems/ActorResearchChamber.uasset",
+        "game_path": "/Game/Items/DestructionItems/ActorResearchChamber",
+        "compression": "Zlib",
+        "name_count": 49,
+        "references": [
+          "/Game/Scenarios/POIs/Modern/POItems/Item_ModernPOI_Wreckage_GenericT1_C",
+          "/Game/Scenarios/POIs/Modern/POItems/Item_ModernPOI_Wreckage_GenericT1_D",
+          "/Game/Scenarios/POIs/Modern/POItems/Item_ModernPOI_Wrecked_ResearchPlatform"
+        ]
+      },
+      {
+        "name": "GatewayKey_Arid",
+        "pak_path": "Astro/Content/Items/GateTech/GatewayKey_Arid.uasset",
+        "game_path": "/Game/Items/GateTech/GatewayKey_Arid",
+        "compression": "Zlib",
+        "name_count": 64,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Base",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Arid",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Arid"
+        ]
+      },
+      {
+        "name": "GatewayKey_Base",
+        "pak_path": "Astro/Content/Items/GateTech/GatewayKey_Base.uasset",
+        "game_path": "/Game/Items/GateTech/GatewayKey_Base",
+        "compression": "Zlib",
+        "name_count": 271,
+        "references": [
+          "/Game/Animations/GateTech/GatewayKey/GateKey_GlyphOpacity_Curve",
+          "/Game/Animations/GateTech/GatewayKey/GateKey_Printer_Curve",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_01",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base",
+          "/Game/Models/GateTech/gate_key_base",
+          "/Game/Slots/ChassisSlots/ChassisSlot_T1"
+        ]
+      },
+      {
+        "name": "GatewayKey_Exotic",
+        "pak_path": "Astro/Content/Items/GateTech/GatewayKey_Exotic.uasset",
+        "game_path": "/Game/Items/GateTech/GatewayKey_Exotic",
+        "compression": "Zlib",
+        "name_count": 64,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Base",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Exotic",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Exotic"
+        ]
+      },
+      {
+        "name": "GatewayKey_ExoticMoon",
+        "pak_path": "Astro/Content/Items/GateTech/GatewayKey_ExoticMoon.uasset",
+        "game_path": "/Game/Items/GateTech/GatewayKey_ExoticMoon",
+        "compression": "Zlib",
+        "name_count": 67,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Base",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_ExoticMoon",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_ExoticMoon"
+        ]
+      },
+      {
+        "name": "GatewayKey_Radiated",
+        "pak_path": "Astro/Content/Items/GateTech/GatewayKey_Radiated.uasset",
+        "game_path": "/Game/Items/GateTech/GatewayKey_Radiated",
+        "compression": "Zlib",
+        "name_count": 67,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Base",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Radiated",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Radiated"
+        ]
+      },
+      {
+        "name": "GatewayKey_Terran",
+        "pak_path": "Astro/Content/Items/GateTech/GatewayKey_Terran.uasset",
+        "game_path": "/Game/Items/GateTech/GatewayKey_Terran",
+        "compression": "Zlib",
+        "name_count": 67,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Base",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Terran",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Terran"
+        ]
+      },
+      {
+        "name": "GatewayKey_TerranMoon",
+        "pak_path": "Astro/Content/Items/GateTech/GatewayKey_TerranMoon.uasset",
+        "game_path": "/Game/Items/GateTech/GatewayKey_TerranMoon",
+        "compression": "Zlib",
+        "name_count": 67,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Base",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_TerranMoon",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_TerranMoon"
+        ]
+      },
+      {
+        "name": "GatewayKey_Tundra",
+        "pak_path": "Astro/Content/Items/GateTech/GatewayKey_Tundra.uasset",
+        "game_path": "/Game/Items/GateTech/GatewayKey_Tundra",
+        "compression": "Zlib",
+        "name_count": 67,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Base",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Tundra",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Tundra"
+        ]
+      },
+      {
+        "name": "GatewayKey",
+        "pak_path": "Astro/Content/Items/ItemTypes/GateTech/GatewayKey.uasset",
+        "game_path": "/Game/Items/ItemTypes/GateTech/GatewayKey",
+        "compression": "Zlib",
+        "name_count": 47,
+        "references": [
+          "/Game/Globals/StringTables/Items",
+          "/Game/Globals/StringTables/Items.Items",
+          "/Game/Items/GateTech/GatewayKey_Base"
+        ]
+      },
+      {
+        "name": "GatewayKey_Arid",
+        "pak_path": "Astro/Content/Items/ItemTypes/GateTech/GatewayKey_Arid.uasset",
+        "game_path": "/Game/Items/ItemTypes/GateTech/GatewayKey_Arid",
+        "compression": "Zlib",
+        "name_count": 43,
+        "references": [
+          "/Game/Globals/StringTables/Items",
+          "/Game/Globals/StringTables/Items.Items",
+          "/Game/Items/GateTech/GatewayKey_Arid"
+        ]
+      },
+      {
+        "name": "GatewayKey_Exotic",
+        "pak_path": "Astro/Content/Items/ItemTypes/GateTech/GatewayKey_Exotic.uasset",
+        "game_path": "/Game/Items/ItemTypes/GateTech/GatewayKey_Exotic",
+        "compression": "Zlib",
+        "name_count": 43,
+        "references": [
+          "/Game/Globals/StringTables/Items",
+          "/Game/Globals/StringTables/Items.Items",
+          "/Game/Items/GateTech/GatewayKey_Exotic"
+        ]
+      },
+      {
+        "name": "GatewayKey_ExoticMoon",
+        "pak_path": "Astro/Content/Items/ItemTypes/GateTech/GatewayKey_ExoticMoon.uasset",
+        "game_path": "/Game/Items/ItemTypes/GateTech/GatewayKey_ExoticMoon",
+        "compression": "Zlib",
+        "name_count": 43,
+        "references": [
+          "/Game/Globals/StringTables/Items",
+          "/Game/Globals/StringTables/Items.Items",
+          "/Game/Items/GateTech/GatewayKey_ExoticMoon"
+        ]
+      },
+      {
+        "name": "GatewayKey_Radiated",
+        "pak_path": "Astro/Content/Items/ItemTypes/GateTech/GatewayKey_Radiated.uasset",
+        "game_path": "/Game/Items/ItemTypes/GateTech/GatewayKey_Radiated",
+        "compression": "Zlib",
+        "name_count": 43,
+        "references": [
+          "/Game/Globals/StringTables/Items",
+          "/Game/Globals/StringTables/Items.Items",
+          "/Game/Items/GateTech/GatewayKey_Radiated"
+        ]
+      },
+      {
+        "name": "GatewayKey_Terran",
+        "pak_path": "Astro/Content/Items/ItemTypes/GateTech/GatewayKey_Terran.uasset",
+        "game_path": "/Game/Items/ItemTypes/GateTech/GatewayKey_Terran",
+        "compression": "Zlib",
+        "name_count": 43,
+        "references": [
+          "/Game/Globals/StringTables/Items",
+          "/Game/Globals/StringTables/Items.Items",
+          "/Game/Items/GateTech/GatewayKey_Terran"
+        ]
+      },
+      {
+        "name": "GatewayKey_TerranMoon",
+        "pak_path": "Astro/Content/Items/ItemTypes/GateTech/GatewayKey_TerranMoon.uasset",
+        "game_path": "/Game/Items/ItemTypes/GateTech/GatewayKey_TerranMoon",
+        "compression": "Zlib",
+        "name_count": 43,
+        "references": [
+          "/Game/Globals/StringTables/Items",
+          "/Game/Globals/StringTables/Items.Items",
+          "/Game/Items/GateTech/GatewayKey_TerranMoon"
+        ]
+      },
+      {
+        "name": "GatewayKey_Tundra",
+        "pak_path": "Astro/Content/Items/ItemTypes/GateTech/GatewayKey_Tundra.uasset",
+        "game_path": "/Game/Items/ItemTypes/GateTech/GatewayKey_Tundra",
+        "compression": "Zlib",
+        "name_count": 43,
+        "references": [
+          "/Game/Globals/StringTables/Items",
+          "/Game/Globals/StringTables/Items.Items",
+          "/Game/Items/GateTech/GatewayKey_Tundra"
+        ]
+      },
+      {
+        "name": "MissionTrailhead02-Gateways",
+        "pak_path": "Astro/Content/Missions/MissionTrailhead02-Gateways.uasset",
+        "game_path": "/Game/Missions/MissionTrailhead02-Gateways",
+        "compression": "Zlib",
+        "name_count": 116,
+        "references": [
+          "/Game/Globals/StringTables/Missions",
+          "/Game/Globals/StringTables/Missions.Missions",
+          "/Game/Items/ItemTypes/Components/RTG_T1_IT",
+          "/Game/UI/Textures/Icons/Gate/ui_icon_gate_chamber"
+        ]
+      },
+      {
+        "name": "gate_broken_platform_sunRoom",
+        "pak_path": "Astro/Content/Models/GateTech/gate_broken_platform_sunRoom.uasset",
+        "game_path": "/Game/Models/GateTech/gate_broken_platform_sunRoom",
+        "compression": "Zlib",
+        "name_count": 62,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_ShapesBroken_VertexAnimations_SunRoom_Platform"
+        ]
+      },
+      {
+        "name": "gate_broken_shape_1",
+        "pak_path": "Astro/Content/Models/GateTech/gate_broken_shape_1.uasset",
+        "game_path": "/Game/Models/GateTech/gate_broken_shape_1",
+        "compression": "Zlib",
+        "name_count": 63,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_ShapesBroken_VertexAnimations",
+          "/Game/Models/GateTech/gate_broken_shape"
+        ]
+      },
+      {
+        "name": "gate_broken_shape_2",
+        "pak_path": "Astro/Content/Models/GateTech/gate_broken_shape_2.uasset",
+        "game_path": "/Game/Models/GateTech/gate_broken_shape_2",
+        "compression": "Zlib",
+        "name_count": 63,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_ShapesBroken_VertexAnimations",
+          "/Game/Models/GateTech/gate_broken_shape"
+        ]
+      },
+      {
+        "name": "gate_broken_shape_3",
+        "pak_path": "Astro/Content/Models/GateTech/gate_broken_shape_3.uasset",
+        "game_path": "/Game/Models/GateTech/gate_broken_shape_3",
+        "compression": "Zlib",
+        "name_count": 63,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_ShapesBroken_VertexAnimations",
+          "/Game/Models/GateTech/gate_broken_shape"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_eneregy_beacon",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_eneregy_beacon.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_eneregy_beacon",
+        "compression": "Zlib",
+        "name_count": 62,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Beacon"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_pattern_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_pattern_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_pattern_lines",
+        "compression": "Zlib",
+        "name_count": 62,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_puzzle_control_panel",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_puzzle_control_panel.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_puzzle_control_panel",
+        "compression": "Zlib",
+        "name_count": 79,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_puzzle_core_beam",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_puzzle_core_beam.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_puzzle_core_beam",
+        "compression": "Zlib",
+        "name_count": 80,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_puzzle_door",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_puzzle_door.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_puzzle_door",
+        "compression": "Zlib",
+        "name_count": 80,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_puzzle_socket",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_puzzle_socket.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_puzzle_socket",
+        "compression": "Zlib",
+        "name_count": 98,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient",
+          "/Game/Materials/GateTech/MI_Chamber_Panning_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/GateTech/M_gate_metal_silver"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_puzzle_step1",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_puzzle_step1.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_puzzle_step1",
+        "compression": "Zlib",
+        "name_count": 83,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Power_Gauge",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_puzzle_step2",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_puzzle_step2.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_puzzle_step2",
+        "compression": "Zlib",
+        "name_count": 83,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Power_Gauge",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_puzzle_step3",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_puzzle_step3.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_puzzle_step3",
+        "compression": "Zlib",
+        "name_count": 83,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Power_Gauge",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_puzzle_tunnel",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_puzzle_tunnel.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_puzzle_tunnel",
+        "compression": "Zlib",
+        "name_count": 84,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_chamber_001_shell_a",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_001_shell_a.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_001_shell_a",
+        "compression": "Zlib",
+        "name_count": 92,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient",
+          "/Game/Materials/GateTech/MI_Chamber_Panning_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_chamber_002_pattern_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_002_pattern_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_002_pattern_lines",
+        "compression": "Zlib",
+        "name_count": 64,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_chamber_003_pattern_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_003_pattern_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_003_pattern_lines",
+        "compression": "Zlib",
+        "name_count": 64,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_chamber_004_pattern_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_004_pattern_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_004_pattern_lines",
+        "compression": "Zlib",
+        "name_count": 64,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_chamber_005_pattern_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_005_pattern_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_005_pattern_lines",
+        "compression": "Zlib",
+        "name_count": 64,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_chamber_006_pattern_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_006_pattern_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_006_pattern_lines",
+        "compression": "Zlib",
+        "name_count": 64,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_chamber_007_pattern_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_007_pattern_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_007_pattern_lines",
+        "compression": "Zlib",
+        "name_count": 64,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_a_piece101",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_a_piece101.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_a_piece101",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_a_piece102",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_a_piece102.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_a_piece102",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_a_puzzle01",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_a_puzzle01.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_a_puzzle01",
+        "compression": "Zlib",
+        "name_count": 91,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/temp/invisible"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_a_puzzle02",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_a_puzzle02.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_a_puzzle02",
+        "compression": "Zlib",
+        "name_count": 91,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/temp/invisible"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_a_puzzle03",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_a_puzzle03.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_a_puzzle03",
+        "compression": "Zlib",
+        "name_count": 91,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/temp/invisible"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_b_piece101",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_b_piece101.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_b_piece101",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_b_piece102",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_b_piece102.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_b_piece102",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_b_piece201",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_b_piece201.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_b_piece201",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_c_piece101",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_c_piece101.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_c_piece101",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_c_piece102",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_c_piece102.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_c_piece102",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_c_piece201",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_c_piece201.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_c_piece201",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_c_piece202",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_c_piece202.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_c_piece202",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_c_piece301",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_c_piece301.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_c_piece301",
+        "compression": "Zlib",
+        "name_count": 87,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_shell_a",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_shell_a.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_shell_a",
+        "compression": "Zlib",
+        "name_count": 106,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Chamber_Panning_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/GateTech/MI_Gate_Portal",
+          "/Game/Materials/GateTech/M_Chamber_Activation_Light"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_shell_b",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_shell_b.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_shell_b",
+        "compression": "Zlib",
+        "name_count": 107,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Chamber_Panning_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_chamber_008_shell_c",
+        "pak_path": "Astro/Content/Models/GateTech/gate_chamber_008_shell_c.uasset",
+        "game_path": "/Game/Models/GateTech/gate_chamber_008_shell_c",
+        "compression": "Zlib",
+        "name_count": 112,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base_GW",
+          "/Game/Materials/GateTech/MI_Chamber_Panning_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_control_panel_chamber",
+        "pak_path": "Astro/Content/Models/GateTech/gate_control_panel_chamber.uasset",
+        "game_path": "/Game/Models/GateTech/gate_control_panel_chamber",
+        "compression": "Zlib",
+        "name_count": 86,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Bright"
+        ]
+      },
+      {
+        "name": "gate_control_panel_engine",
+        "pak_path": "Astro/Content/Models/GateTech/gate_control_panel_engine.uasset",
+        "game_path": "/Game/Models/GateTech/gate_control_panel_engine",
+        "compression": "Zlib",
+        "name_count": 79,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Bright"
+        ]
+      },
+      {
+        "name": "gate_control_panel_planet",
+        "pak_path": "Astro/Content/Models/GateTech/gate_control_panel_planet.uasset",
+        "game_path": "/Game/Models/GateTech/gate_control_panel_planet",
+        "compression": "Zlib",
+        "name_count": 81,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Hologram_Planet"
+        ]
+      },
+      {
+        "name": "gate_control_panel_player",
+        "pak_path": "Astro/Content/Models/GateTech/gate_control_panel_player.uasset",
+        "game_path": "/Game/Models/GateTech/gate_control_panel_player",
+        "compression": "Zlib",
+        "name_count": 79,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Control_Panel_Player"
+        ]
+      },
+      {
+        "name": "gate_control_panel_station",
+        "pak_path": "Astro/Content/Models/GateTech/gate_control_panel_station.uasset",
+        "game_path": "/Game/Models/GateTech/gate_control_panel_station",
+        "compression": "Zlib",
+        "name_count": 86,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Bright"
+        ]
+      },
+      {
+        "name": "gate_control_panel_sun",
+        "pak_path": "Astro/Content/Models/GateTech/gate_control_panel_sun.uasset",
+        "game_path": "/Game/Models/GateTech/gate_control_panel_sun",
+        "compression": "Zlib",
+        "name_count": 79,
+        "references": [
+          "/Game/Materials/temp/temp_sun"
+        ]
+      },
+      {
+        "name": "gate_engine_activation_walls",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_activation_walls.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_activation_walls",
+        "compression": "Zlib",
+        "name_count": 83,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Engine_Invisible_Wall"
+        ]
+      },
+      {
+        "name": "gate_engine_arm_center",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_arm_center.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_arm_center",
+        "compression": "Zlib",
+        "name_count": 83,
+        "references": [
+          "/Game/Materials/GateTech/M_Chamber_Shell_Gradient"
+        ]
+      },
+      {
+        "name": "gate_engine_arm_center_pole",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_arm_center_pole.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_arm_center_pole",
+        "compression": "Zlib",
+        "name_count": 84,
+        "references": [
+          "/Game/Materials/GateTech/M_Chamber_Shell_Gradient"
+        ]
+      },
+      {
+        "name": "gate_engine_arm_gravity_volume",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_arm_gravity_volume.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_arm_gravity_volume",
+        "compression": "Zlib",
+        "name_count": 79,
+        "references": []
+      },
+      {
+        "name": "gate_engine_arm_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_arm_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_arm_lines",
+        "compression": "None",
+        "name_count": 64,
+        "references": [
+          "/Game/Materials/GateTech/MAT_Power_Lines_Wayfinder"
+        ]
+      },
+      {
+        "name": "gate_engine_arm_pole_gravity_volume",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_arm_pole_gravity_volume.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_arm_pole_gravity_volume",
+        "compression": "Zlib",
+        "name_count": 79,
+        "references": []
+      },
+      {
+        "name": "gate_engine_arm_pole_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_arm_pole_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_arm_pole_lines",
+        "compression": "None",
+        "name_count": 65,
+        "references": [
+          "/Game/Materials/GateTech/MAT_Power_Lines_Wayfinder"
+        ]
+      },
+      {
+        "name": "gate_engine_arm_sockets",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_arm_sockets.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_arm_sockets",
+        "compression": "Zlib",
+        "name_count": 84,
+        "references": []
+      },
+      {
+        "name": "gate_engine_core_gravity_arm",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_core_gravity_arm.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_core_gravity_arm",
+        "compression": "Zlib",
+        "name_count": 79,
+        "references": []
+      },
+      {
+        "name": "gate_engine_core_gravity_center",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_core_gravity_center.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_core_gravity_center",
+        "compression": "Zlib",
+        "name_count": 79,
+        "references": []
+      },
+      {
+        "name": "gate_engine_floating_diamond",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_floating_diamond.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_floating_diamond",
+        "compression": "Zlib",
+        "name_count": 83,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_engine_floating_diamond_gravity_volume",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_floating_diamond_gravity_volume.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_floating_diamond_gravity_volume",
+        "compression": "Zlib",
+        "name_count": 79,
+        "references": []
+      },
+      {
+        "name": "gate_engine_floating_diamond_sockets",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_floating_diamond_sockets.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_floating_diamond_sockets",
+        "compression": "Zlib",
+        "name_count": 82,
+        "references": []
+      },
+      {
+        "name": "gate_engine_key_plinth",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_key_plinth.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_key_plinth",
+        "compression": "Zlib",
+        "name_count": 84,
+        "references": [
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_01",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base"
+        ]
+      },
+      {
+        "name": "gate_engine_platform_lines",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_platform_lines.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_platform_lines",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/M_Power_Lines_Wayfinder_Solid"
+        ]
+      },
+      {
+        "name": "gate_engine_platform_walled",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_platform_walled.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_platform_walled",
+        "compression": "Zlib",
+        "name_count": 89,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_engine_platform_walled_LynLair",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_platform_walled_LynLair.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_platform_walled_LynLair",
+        "compression": "Zlib",
+        "name_count": 123,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/Snails/FX/MI_Triplannar_Rift_Lightning_Chronos_02",
+          "/Game/Materials/Snails/FX/M_Triplannar_Rift_Lightning",
+          "/Game/Materials/character/CustomPalettes/MI_palette_suits_lights_carbonated_GlitchWalkers",
+          "/Game/Materials/modules/palette_exo_modern"
+        ]
+      },
+      {
+        "name": "gate_engine_puzzle_socket",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_puzzle_socket.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_puzzle_socket",
+        "compression": "Zlib",
+        "name_count": 96,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Panning_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/GateTech/MI_Chamber_Socket_Glow",
+          "/Game/Materials/GateTech/M_gate_metal_silver"
+        ]
+      },
+      {
+        "name": "gate_engine_round_shell_frame",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_round_shell_frame.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_round_shell_frame",
+        "compression": "Zlib",
+        "name_count": 86,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/GateTech/M_gate_engine_core_surface"
+        ]
+      },
+      {
+        "name": "gate_engine_round_shell_wire",
+        "pak_path": "Astro/Content/Models/GateTech/gate_engine_round_shell_wire.uasset",
+        "game_path": "/Game/Models/GateTech/gate_engine_round_shell_wire",
+        "compression": "Zlib",
+        "name_count": 66,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_glyph_display",
+        "pak_path": "Astro/Content/Models/GateTech/gate_glyph_display.uasset",
+        "game_path": "/Game/Models/GateTech/gate_glyph_display",
+        "compression": "Zlib",
+        "name_count": 82,
+        "references": [
+          "/Game/Materials/GateTech/M_Chamber_Glyph_Display"
+        ]
+      },
+      {
+        "name": "gate_key_base",
+        "pak_path": "Astro/Content/Models/GateTech/gate_key_base.uasset",
+        "game_path": "/Game/Models/GateTech/gate_key_base",
+        "compression": "Zlib",
+        "name_count": 86,
+        "references": [
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_01",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base"
+        ]
+      },
+      {
+        "name": "gate_rift_anchor_t1",
+        "pak_path": "Astro/Content/Models/GateTech/gate_rift_anchor_t1.uasset",
+        "game_path": "/Game/Models/GateTech/gate_rift_anchor_t1",
+        "compression": "Zlib",
+        "name_count": 81,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Rift_Anchor",
+          "/Game/Materials/GateTech/MI_Rift_Aberration_FX"
+        ]
+      },
+      {
+        "name": "gate_rift_skybreaker_t1",
+        "pak_path": "Astro/Content/Models/GateTech/gate_rift_skybreaker_t1.uasset",
+        "game_path": "/Game/Models/GateTech/gate_rift_skybreaker_t1",
+        "compression": "Zlib",
+        "name_count": 80,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Rift_Anchor",
+          "/Game/Materials/GateTech/MI_Rift_Aberration_FX_02"
+        ]
+      },
+      {
+        "name": "gate_station_arch_01",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_arch_01.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_arch_01",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_arch_02",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_arch_02.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_arch_02",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_arch_03",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_arch_03.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_arch_03",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_arch_04",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_arch_04.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_arch_04",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_arch_05",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_arch_05.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_arch_05",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_arch_06",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_arch_06.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_arch_06",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_arch_07",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_arch_07.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_arch_07",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_bridge",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_bridge.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_bridge",
+        "compression": "Zlib",
+        "name_count": 83,
+        "references": [
+          "/Game/Materials/GateTech/M_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_key_plinth",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_key_plinth.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_key_plinth",
+        "compression": "Zlib",
+        "name_count": 97,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base",
+          "/Game/Materials/GateTech/MI_Chamber_Panning_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/GateTech/M_Chamber_Glyph_Display"
+        ]
+      },
+      {
+        "name": "gate_station_platform_landing",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_platform_landing.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_platform_landing",
+        "compression": "Zlib",
+        "name_count": 89,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/GateTech/M_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_platform_teleporter",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_platform_teleporter.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_platform_teleporter",
+        "compression": "Zlib",
+        "name_count": 93,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Materials/GateTech/M_Chamber_Energy_Flow_Lines"
+        ]
+      },
+      {
+        "name": "gate_station_platforms_sockets",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_platforms_sockets.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_platforms_sockets",
+        "compression": "Zlib",
+        "name_count": 91,
+        "references": []
+      },
+      {
+        "name": "gate_station_portal_large",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_portal_large.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_portal_large",
+        "compression": "Zlib",
+        "name_count": 60,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Portal"
+        ]
+      },
+      {
+        "name": "gate_station_ring_01",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_ring_01.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_ring_01",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/M_Station_Pulse_Rings"
+        ]
+      },
+      {
+        "name": "gate_station_ring_02",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_ring_02.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_ring_02",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/M_Station_Pulse_Rings"
+        ]
+      },
+      {
+        "name": "gate_station_ring_03",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_ring_03.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_ring_03",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/M_Station_Pulse_Rings"
+        ]
+      },
+      {
+        "name": "gate_station_ring_04",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_ring_04.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_ring_04",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/M_Station_Pulse_Rings"
+        ]
+      },
+      {
+        "name": "gate_station_ring_05",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_ring_05.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_ring_05",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/M_Station_Pulse_Rings"
+        ]
+      },
+      {
+        "name": "gate_station_ring_06",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_ring_06.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_ring_06",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/M_Station_Pulse_Rings"
+        ]
+      },
+      {
+        "name": "gate_station_ring_07",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_ring_07.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_ring_07",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": [
+          "/Game/Materials/GateTech/M_Station_Pulse_Rings"
+        ]
+      },
+      {
+        "name": "gate_station_spiral",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_spiral.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_spiral",
+        "compression": "Zlib",
+        "name_count": 85,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines",
+          "/Game/Materials/GateTech/M_Chamber_Shell_Gradient"
+        ]
+      },
+      {
+        "name": "gate_station_structure",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_structure.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_structure",
+        "compression": "Zlib",
+        "name_count": 95,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple"
+        ]
+      },
+      {
+        "name": "gate_station_wall",
+        "pak_path": "Astro/Content/Models/GateTech/gate_station_wall.uasset",
+        "game_path": "/Game/Models/GateTech/gate_station_wall",
+        "compression": "Zlib",
+        "name_count": 83,
+        "references": [
+          "/Game/Materials/GateTech/M_Gate_Invisible_Wall"
+        ]
+      },
+      {
+        "name": "gate_submission_platform_glow",
+        "pak_path": "Astro/Content/Models/GateTech/gate_submission_platform_glow.uasset",
+        "game_path": "/Game/Models/GateTech/gate_submission_platform_glow",
+        "compression": "Zlib",
+        "name_count": 63,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Panning_Lines_glitch"
+        ]
+      },
+      {
+        "name": "gate_sunroom_background_sphere",
+        "pak_path": "Astro/Content/Models/GateTech/gate_sunroom_background_sphere.uasset",
+        "game_path": "/Game/Models/GateTech/gate_sunroom_background_sphere",
+        "compression": "Zlib",
+        "name_count": 63,
+        "references": [
+          "/Game/Materials/Chronos/MI_RadialRift",
+          "/Game/Materials/GateTech/MI_Gate_Portal_SunRoom"
+        ]
+      },
+      {
+        "name": "gate_sunroom_center",
+        "pak_path": "Astro/Content/Models/GateTech/gate_sunroom_center.uasset",
+        "game_path": "/Game/Models/GateTech/gate_sunroom_center",
+        "compression": "Zlib",
+        "name_count": 104,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/modules/MI_palette_exo_dynamic_fillbar_vertexanim_extendXYZ_sunRoom_exoCenterPlatform"
+        ]
+      },
+      {
+        "name": "gate_sunroom_dome",
+        "pak_path": "Astro/Content/Models/GateTech/gate_sunroom_dome.uasset",
+        "game_path": "/Game/Models/GateTech/gate_sunroom_dome",
+        "compression": "Zlib",
+        "name_count": 75,
+        "references": [
+          "/Game/Materials/Chronos/MI_Sun_Dome",
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines_Low",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Purple",
+          "/Game/Skyboxes/Old/Skybox_001/MI_SkyBox_Galaxy"
+        ]
+      },
+      {
+        "name": "gate_sunroom_memoryCoil",
+        "pak_path": "Astro/Content/Models/GateTech/gate_sunroom_memoryCoil.uasset",
+        "game_path": "/Game/Models/GateTech/gate_sunroom_memoryCoil",
+        "compression": "Zlib",
+        "name_count": 86,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Power_Gauge",
+          "/Game/Materials/modules/palette_exo_modern"
+        ]
+      },
+      {
+        "name": "gate_sunroom_platform",
+        "pak_path": "Astro/Content/Models/GateTech/gate_sunroom_platform.uasset",
+        "game_path": "/Game/Models/GateTech/gate_sunroom_platform",
+        "compression": "Zlib",
+        "name_count": 98,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_SunRoom",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Shell_Parallax_Reveal_VertexLighting_SunRoom_Platform",
+          "/Game/Materials/GateTech/MI_Gate_Engine_Invisible_Wall",
+          "/Game/Materials/character/CustomCosmetics/MI_palette_exo_suits_cosmetics_alpha_fill_SunRoom"
+        ]
+      },
+      {
+        "name": "gate_sunroom_wall",
+        "pak_path": "Astro/Content/Models/GateTech/gate_sunroom_wall.uasset",
+        "game_path": "/Game/Models/GateTech/gate_sunroom_wall",
+        "compression": "Zlib",
+        "name_count": 64,
+        "references": [
+          "/Game/Materials/GateTech/M_Gate_Invisible_Wall"
+        ]
+      },
+      {
+        "name": "gate_teleport_sphere_volume",
+        "pak_path": "Astro/Content/Models/GateTech/gate_teleport_sphere_volume.uasset",
+        "game_path": "/Game/Models/GateTech/gate_teleport_sphere_volume",
+        "compression": "Zlib",
+        "name_count": 80,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Teleporter_Sphere"
+        ]
+      },
+      {
+        "name": "GateUnlockPlayer",
+        "pak_path": "Astro/Content/Movies/GateUnlockPlayer.uasset",
+        "game_path": "/Game/Movies/GateUnlockPlayer",
+        "compression": "None",
+        "name_count": 14,
+        "references": []
+      },
+      {
+        "name": "GateUnlockPlayer_Video",
+        "pak_path": "Astro/Content/Movies/GateUnlockPlayer_Video.uasset",
+        "game_path": "/Game/Movies/GateUnlockPlayer_Video",
+        "compression": "None",
+        "name_count": 13,
+        "references": [
+          "/Game/Movies/GateUnlockPlayer"
+        ]
+      },
+      {
+        "name": "GateUnlockPlayer_Video_Mat",
+        "pak_path": "Astro/Content/Movies/GateUnlockPlayer_Video_Mat.uasset",
+        "game_path": "/Game/Movies/GateUnlockPlayer_Video_Mat",
+        "compression": "None",
+        "name_count": 35,
+        "references": [
+          "/Game/Movies/GateUnlockPlayer_Video"
+        ]
+      },
+      {
+        "name": "GateUnlockSource",
+        "pak_path": "Astro/Content/Movies/GateUnlockSource.uasset",
+        "game_path": "/Game/Movies/GateUnlockSource",
+        "compression": "None",
+        "name_count": 11,
+        "references": []
+      },
+      {
+        "name": "Chamber_12p_30s",
+        "pak_path": "Astro/Content/Scenarios/Gates/Chambers/Chamber_12p_30s.uasset",
+        "game_path": "/Game/Scenarios/Gates/Chambers/Chamber_12p_30s",
+        "compression": "Zlib",
+        "name_count": 120,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_007_pattern_lines",
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base"
+        ]
+      },
+      {
+        "name": "Chamber_18p_30s",
+        "pak_path": "Astro/Content/Scenarios/Gates/Chambers/Chamber_18p_30s.uasset",
+        "game_path": "/Game/Scenarios/Gates/Chambers/Chamber_18p_30s",
+        "compression": "Zlib",
+        "name_count": 120,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_003_pattern_lines",
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base"
+        ]
+      },
+      {
+        "name": "Chamber_21p_30s",
+        "pak_path": "Astro/Content/Scenarios/Gates/Chambers/Chamber_21p_30s.uasset",
+        "game_path": "/Game/Scenarios/Gates/Chambers/Chamber_21p_30s",
+        "compression": "Zlib",
+        "name_count": 120,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_004_pattern_lines",
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base"
+        ]
+      },
+      {
+        "name": "Chamber_2p_30s",
+        "pak_path": "Astro/Content/Scenarios/Gates/Chambers/Chamber_2p_30s.uasset",
+        "game_path": "/Game/Scenarios/Gates/Chambers/Chamber_2p_30s",
+        "compression": "Zlib",
+        "name_count": 117,
+        "references": [
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base"
+        ]
+      },
+      {
+        "name": "Chamber_4p_30s",
+        "pak_path": "Astro/Content/Scenarios/Gates/Chambers/Chamber_4p_30s.uasset",
+        "game_path": "/Game/Scenarios/Gates/Chambers/Chamber_4p_30s",
+        "compression": "Zlib",
+        "name_count": 120,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_005_pattern_lines",
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base"
+        ]
+      },
+      {
+        "name": "Chamber_4p_30s_Alt",
+        "pak_path": "Astro/Content/Scenarios/Gates/Chambers/Chamber_4p_30s_Alt.uasset",
+        "game_path": "/Game/Scenarios/Gates/Chambers/Chamber_4p_30s_Alt",
+        "compression": "Zlib",
+        "name_count": 120,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_002_pattern_lines",
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base"
+        ]
+      },
+      {
+        "name": "Chamber_8p_30s",
+        "pak_path": "Astro/Content/Scenarios/Gates/Chambers/Chamber_8p_30s.uasset",
+        "game_path": "/Game/Scenarios/Gates/Chambers/Chamber_8p_30s",
+        "compression": "Zlib",
+        "name_count": 120,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_006_pattern_lines",
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base"
+        ]
+      },
+      {
+        "name": "Chamber_PowerFlow_Base",
+        "pak_path": "Astro/Content/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base.uasset",
+        "game_path": "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base",
+        "compression": "Zlib",
+        "name_count": 726,
+        "references": [
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/Chamber_CrawlingLines",
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/Chamber_LightArray_Intensity",
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/Chamber_Period_Curve",
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/Chamber_Symbol",
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/GateChamberPowerPuzzle_AnimBP",
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/gate_chamber_puzzle_teleport",
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/gate_chamber_skeleton_puzzle",
+          "/Game/Character/DesignAstro",
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Internal_Glow_Gradient",
+          "/Game/Materials/GateTech/MI_Chamber_Panning_Lines",
+          "/Game/Materials/GateTech/MI_Chamber_Power_Gauge",
+          "/Game/Materials/GateTech/M_Chamber_Shell_Parallax_Reveal_Instance",
+          "/Game/Models/GateTech/gate_chamber_001_eneregy_beacon",
+          "/Game/Models/GateTech/gate_chamber_001_pattern_lines",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_door",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_socket",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step1",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step2",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step3",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_tunnel",
+          "/Game/Models/GateTech/gate_chamber_001_shell_a",
+          "/Game/Scenarios/Gates/Chambers/PowerFlowChamberState",
+          "/Game/Scenarios/Gates/ControlPanel/TeleporterControlPanel",
+          "/Game/Slots/PowerSlot_StreamingCable"
+        ]
+      },
+      {
+        "name": "PowerFlowChamberState",
+        "pak_path": "Astro/Content/Scenarios/Gates/Chambers/PowerFlowChamberState.uasset",
+        "game_path": "/Game/Scenarios/Gates/Chambers/PowerFlowChamberState",
+        "compression": "None",
+        "name_count": 24,
+        "references": []
+      },
+      {
+        "name": "StationTeleporterControlPanel",
+        "pak_path": "Astro/Content/Scenarios/Gates/ControlPanel/StationTeleporterControlPanel.uasset",
+        "game_path": "/Game/Scenarios/Gates/ControlPanel/StationTeleporterControlPanel",
+        "compression": "Zlib",
+        "name_count": 57,
+        "references": [
+          "/Game/Scenarios/Gates/ControlPanel/TeleporterControlPanel"
+        ]
+      },
+      {
+        "name": "TeleporterControlPanel",
+        "pak_path": "Astro/Content/Scenarios/Gates/ControlPanel/TeleporterControlPanel.uasset",
+        "game_path": "/Game/Scenarios/Gates/ControlPanel/TeleporterControlPanel",
+        "compression": "Zlib",
+        "name_count": 264,
+        "references": [
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Bright",
+          "/Game/Materials/GateTech/MI_Chamber_Control_Panel_Dim",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_control_panel",
+          "/Game/Models/GateTech/gate_control_panel_player",
+          "/Game/Scenarios/Gates/TeleportationBubble/GateTeleportationBubble",
+          "/Game/UI/Textures/Icons/Gate/ui_icon_gate_chamber",
+          "/Game/UI/Textures/Icons/Generic/ui_icon_circle_bg"
+        ]
+      },
+      {
+        "name": "GW_gate_engine_arm_structure_glitch",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/GW_gate_engine_arm_structure_glitch.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/GW_gate_engine_arm_structure_glitch",
+        "compression": "Zlib",
+        "name_count": 78,
+        "references": [
+          "/Game/Materials/modules/module_glass_01",
+          "/Game/Models/GateTech/gate_engine_arm_center",
+          "/Game/Models/GateTech/gate_engine_arm_gravity_volume",
+          "/Game/Models/GateTech/gate_engine_arm_lines"
+        ]
+      },
+      {
+        "name": "GatewayEngine_Arid",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/GatewayEngine_Arid.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/GatewayEngine_Arid",
+        "compression": "Zlib",
+        "name_count": 296,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Arid",
+          "/Game/Items/ItemTypes/Composites/ExplosivePowder",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Arid",
+          "/Game/Items/ItemTypes/Intangibles/Planets/Arid",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_ExplosivePowder",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Arid",
+          "/Game/Scenarios/Gates/Engines/GatewayEngine_Base",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure"
+        ]
+      },
+      {
+        "name": "GatewayEngine_Base",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/GatewayEngine_Base.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/GatewayEngine_Base",
+        "compression": "Zlib",
+        "name_count": 931,
+        "references": [
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/gate_chamber_puzzle_teleport",
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/gate_chamber_skeleton_puzzle",
+          "/Game/Animations/GateTech/EngineItemPuzzle/GateEngineItemPuzzle_AnimBP",
+          "/Game/Character/DesignAstro",
+          "/Game/Effects/ParticleSystems/Gates/PS_StarField",
+          "/Game/Globals/ResourceLists/GatewayKeys",
+          "/Game/Items/GateTech/GatewayKey_Base",
+          "/Game/Items/ItemTypes/Minables/Compound",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Compound",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_01",
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines_Low",
+          "/Game/Materials/GateTech/MI_Chamber_Energy_Flow_Lines_Med",
+          "/Game/Materials/GateTech/MI_Chamber_Key_Base",
+          "/Game/Materials/modules/module_glass_01",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_door",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step1",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step2",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step3",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_tunnel",
+          "/Game/Models/GateTech/gate_engine_activation_walls",
+          "/Game/Models/GateTech/gate_engine_arm_sockets",
+          "/Game/Models/GateTech/gate_engine_core_gravity_arm",
+          "/Game/Models/GateTech/gate_engine_core_gravity_center",
+          "/Game/Models/GateTech/gate_engine_floating_diamond_sockets",
+          "/Game/Models/GateTech/gate_engine_key_plinth",
+          "/Game/Models/GateTech/gate_engine_platform_lines",
+          "/Game/Models/GateTech/gate_engine_platform_walled",
+          "/Game/Models/GateTech/gate_engine_puzzle_socket",
+          "/Game/Models/GateTech/gate_engine_round_shell_frame",
+          "/Game/Models/GateTech/gate_engine_round_shell_wire",
+          "/Game/Models/GateTech/gate_glyph_display",
+          "/Game/Scenarios/Gates/ControlPanel/TeleporterControlPanel",
+          "/Game/Scenarios/Gates/Engines/ItemPuzzleEngineState",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure",
+          "/Game/Slots/ResourceSlot_GateTech"
+        ]
+      },
+      {
+        "name": "GatewayEngine_Exotic",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/GatewayEngine_Exotic.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/GatewayEngine_Exotic",
+        "compression": "Zlib",
+        "name_count": 296,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Exotic",
+          "/Game/Items/ItemTypes/Composites/Graphene",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Exotic",
+          "/Game/Items/ItemTypes/Intangibles/Planets/Exotic",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Graphene",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Exotic",
+          "/Game/Scenarios/Gates/Engines/GatewayEngine_Base",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure"
+        ]
+      },
+      {
+        "name": "GatewayEngine_ExoticMoon",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/GatewayEngine_ExoticMoon.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/GatewayEngine_ExoticMoon",
+        "compression": "Zlib",
+        "name_count": 299,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_ExoticMoon",
+          "/Game/Items/ItemTypes/Composites/Silicone",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_ExoticMoon",
+          "/Game/Items/ItemTypes/Intangibles/Planets/Exotic_Moon_IT",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_ExoticMoon",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Silicone",
+          "/Game/Scenarios/Gates/Engines/GatewayEngine_Base",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure"
+        ]
+      },
+      {
+        "name": "GatewayEngine_Radiated",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/GatewayEngine_Radiated.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/GatewayEngine_Radiated",
+        "compression": "Zlib",
+        "name_count": 296,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Radiated",
+          "/Game/Items/ItemTypes/Gases/Hydrogen",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Radiated",
+          "/Game/Items/ItemTypes/Intangibles/Planets/Radiated",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Hydrogen",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Radiated",
+          "/Game/Scenarios/Gates/Engines/GatewayEngine_Base",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure"
+        ]
+      },
+      {
+        "name": "GatewayEngine_Terran",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/GatewayEngine_Terran.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/GatewayEngine_Terran",
+        "compression": "Zlib",
+        "name_count": 296,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Terran",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Terran",
+          "/Game/Items/ItemTypes/Intangibles/Planets/Terran",
+          "/Game/Items/ItemTypes/Minables/Quartz",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Terran",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Quartz",
+          "/Game/Scenarios/Gates/Engines/GatewayEngine_Base",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure"
+        ]
+      },
+      {
+        "name": "GatewayEngine_TerranMoon",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/GatewayEngine_TerranMoon.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/GatewayEngine_TerranMoon",
+        "compression": "Zlib",
+        "name_count": 299,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_TerranMoon",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_TerranMoon",
+          "/Game/Items/ItemTypes/Intangibles/Planets/Barren",
+          "/Game/Items/ItemTypes/Intermediates/Zinc",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_TerranMoon",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Zinc",
+          "/Game/Scenarios/Gates/Engines/GatewayEngine_Base",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure"
+        ]
+      },
+      {
+        "name": "GatewayEngine_Tundra",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/GatewayEngine_Tundra.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/GatewayEngine_Tundra",
+        "compression": "Zlib",
+        "name_count": 296,
+        "references": [
+          "/Game/Items/GateTech/GatewayKey_Tundra",
+          "/Game/Items/ItemTypes/Composites/Diamond",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Tundra",
+          "/Game/Items/ItemTypes/Intangibles/Planets/Tundra",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Diamond",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Tundra",
+          "/Game/Scenarios/Gates/Engines/GatewayEngine_Base",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure"
+        ]
+      },
+      {
+        "name": "ItemPuzzleEngineState",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/ItemPuzzleEngineState.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/ItemPuzzleEngineState",
+        "compression": "None",
+        "name_count": 18,
+        "references": []
+      },
+      {
+        "name": "gate_engine_arm_pole_structure",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/gate_engine_arm_pole_structure.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+        "compression": "Zlib",
+        "name_count": 78,
+        "references": [
+          "/Game/Materials/modules/module_glass_01",
+          "/Game/Models/GateTech/gate_engine_arm_center_pole",
+          "/Game/Models/GateTech/gate_engine_arm_pole_gravity_volume",
+          "/Game/Models/GateTech/gate_engine_arm_pole_lines"
+        ]
+      },
+      {
+        "name": "gate_engine_arm_structure",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/gate_engine_arm_structure.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+        "compression": "Zlib",
+        "name_count": 75,
+        "references": [
+          "/Game/Materials/modules/module_glass_01",
+          "/Game/Models/GateTech/gate_engine_arm_center",
+          "/Game/Models/GateTech/gate_engine_arm_gravity_volume",
+          "/Game/Models/GateTech/gate_engine_arm_lines"
+        ]
+      },
+      {
+        "name": "gate_engine_floating_diamond_structure",
+        "pak_path": "Astro/Content/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure.uasset",
+        "game_path": "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure",
+        "compression": "Zlib",
+        "name_count": 73,
+        "references": [
+          "/Game/Materials/modules/module_glass_01",
+          "/Game/Models/GateTech/gate_engine_floating_diamond",
+          "/Game/Models/GateTech/gate_engine_floating_diamond_gravity_volume"
+        ]
+      },
+      {
+        "name": "GatewayHeart",
+        "pak_path": "Astro/Content/Scenarios/Gates/Station/GatewayHeart.uasset",
+        "game_path": "/Game/Scenarios/Gates/Station/GatewayHeart",
+        "compression": "Zlib",
+        "name_count": 230,
+        "references": [
+          "/Game/Exploration/StationLandingPad",
+          "/Game/Globals/StringTables/GateTech",
+          "/Game/Globals/StringTables/GateTech.GateTech",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_control_panel",
+          "/Game/Scenarios/Gates/Station/Gateway_Station",
+          "/Game/UI/Textures/Icons/Gate/ui_icon_gate_chamber",
+          "/Game/UI/Textures/Icons/Generic/ui_icon_circle_bg"
+        ]
+      },
+      {
+        "name": "Gateway_Station",
+        "pak_path": "Astro/Content/Scenarios/Gates/Station/Gateway_Station.uasset",
+        "game_path": "/Game/Scenarios/Gates/Station/Gateway_Station",
+        "compression": "Zlib",
+        "name_count": 708,
+        "references": [
+          "/Game/Animations/GateTech/ChamberPowerPuzzle/gate_chamber_skeleton_puzzle",
+          "/Game/Animations/GateTech/GateStation/GateStationHeartPedestal/GateStationHeartPedastal_AnimBP",
+          "/Game/Animations/GateTech/GateStation/GateStation_AnimBP",
+          "/Game/Animations/GateTech/GateStation/GateStation_skinned",
+          "/Game/Camera/PlanetGamepadSelectRig",
+          "/Game/Camera/PlanetRig",
+          "/Game/Exploration/StationLandingPad",
+          "/Game/Globals/GateObjectIndicators/GateObjectDefinitions/StationGateObjectIndicatorDefinitions",
+          "/Game/Globals/ResourceLists/GatewayKeys",
+          "/Game/Globals/StringTables/Planets",
+          "/Game/Globals/StringTables/Planets.Planets",
+          "/Game/Items/GateTech/GatewayKey_Arid",
+          "/Game/Items/GateTech/GatewayKey_Base",
+          "/Game/Items/GateTech/GatewayKey_Exotic",
+          "/Game/Items/GateTech/GatewayKey_ExoticMoon",
+          "/Game/Items/GateTech/GatewayKey_Radiated",
+          "/Game/Items/GateTech/GatewayKey_Terran",
+          "/Game/Items/GateTech/GatewayKey_TerranMoon",
+          "/Game/Items/GateTech/GatewayKey_Tundra",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Arid",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Exotic",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_ExoticMoon",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Radiated",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Terran",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_TerranMoon",
+          "/Game/Materials/GateTech/Glyphs/MI_Chamber_Glyph_Display_Key_Tundra",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_door",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step1",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step2",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_step3",
+          "/Game/Models/GateTech/gate_chamber_001_puzzle_tunnel",
+          "/Game/Models/GateTech/gate_station_arch_01",
+          "/Game/Models/GateTech/gate_station_arch_02",
+          "/Game/Models/GateTech/gate_station_arch_03",
+          "/Game/Models/GateTech/gate_station_arch_04",
+          "/Game/Models/GateTech/gate_station_arch_05",
+          "/Game/Models/GateTech/gate_station_arch_06",
+          "/Game/Models/GateTech/gate_station_arch_07",
+          "/Game/Models/GateTech/gate_station_bridge",
+          "/Game/Models/GateTech/gate_station_key_plinth",
+          "/Game/Models/GateTech/gate_station_platform_landing",
+          "/Game/Models/GateTech/gate_station_platform_teleporter",
+          "/Game/Models/GateTech/gate_station_platforms_sockets",
+          "/Game/Models/GateTech/gate_station_ring_01",
+          "/Game/Models/GateTech/gate_station_ring_02",
+          "/Game/Models/GateTech/gate_station_ring_03",
+          "/Game/Models/GateTech/gate_station_ring_04",
+          "/Game/Models/GateTech/gate_station_ring_05",
+          "/Game/Models/GateTech/gate_station_ring_06",
+          "/Game/Models/GateTech/gate_station_ring_07",
+          "/Game/Models/GateTech/gate_station_spiral",
+          "/Game/Models/GateTech/gate_station_structure",
+          "/Game/Models/GateTech/gate_station_wall",
+          "/Game/Scenarios/Gates/ControlPanel/StationTeleporterControlPanel",
+          "/Game/Scenarios/Gates/Station/GatewayHeart",
+          "/Game/Slots/ResourceSlot_GateTech",
+          "/Game/UI/Textures/ButtonsKeys/ui_key_blank",
+          "/Game/UI/Textures/Icons/Gate/ui_icon_gate_station"
+        ]
+      },
+      {
+        "name": "GateTeleportationBubble",
+        "pak_path": "Astro/Content/Scenarios/Gates/TeleportationBubble/GateTeleportationBubble.uasset",
+        "game_path": "/Game/Scenarios/Gates/TeleportationBubble/GateTeleportationBubble",
+        "compression": "Zlib",
+        "name_count": 184,
+        "references": [
+          "/Game/Camera/TeleporterBubbleRig",
+          "/Game/Models/GateTech/gate_teleport_sphere_volume",
+          "/Game/Scenarios/Gates/TeleportationBubble/TeleportationBubbleExpansion"
+        ]
+      },
+      {
+        "name": "TeleportationBubbleExpansion",
+        "pak_path": "Astro/Content/Scenarios/Gates/TeleportationBubble/TeleportationBubbleExpansion.uasset",
+        "game_path": "/Game/Scenarios/Gates/TeleportationBubble/TeleportationBubbleExpansion",
+        "compression": "None",
+        "name_count": 15,
+        "references": []
+      },
+      {
+        "name": "Resource_2Slot_GateTech",
+        "pak_path": "Astro/Content/Slots/ChassisSlots/Resource_2Slot_GateTech.uasset",
+        "game_path": "/Game/Slots/ChassisSlots/Resource_2Slot_GateTech",
+        "compression": "Zlib",
+        "name_count": 50,
+        "references": [
+          "/Game/Slots/ChassisSlots/Resource_2Slot"
+        ]
+      },
+      {
+        "name": "ResourceSlot_GateTech",
+        "pak_path": "Astro/Content/Slots/ResourceSlot_GateTech.uasset",
+        "game_path": "/Game/Slots/ResourceSlot_GateTech",
+        "compression": "Zlib",
+        "name_count": 50,
+        "references": [
+          "/Game/Slots/ResourceSlot"
+        ]
+      },
+      {
+        "name": "GW_Astro_Gates_GameMode_Instance",
+        "pak_path": "Astro/Content/U32_Expansion/GW_Astro_Gates_GameMode_Instance.uasset",
+        "game_path": "/Game/U32_Expansion/GW_Astro_Gates_GameMode_Instance",
+        "compression": "Zlib",
+        "name_count": 280,
+        "references": [
+          "/Game/Character/DesignAstro",
+          "/Game/Globals/AstroCustomGameSettingsTagsDatabase",
+          "/Game/Globals/Astro_GW_Gates_GameState_Instance",
+          "/Game/Globals/CGMModifierCategoryDefaultValuesDatabase",
+          "/Game/Globals/PlayControllerInstance",
+          "/Game/Maps/Staging_T2_PackedPlanets_Switch",
+          "/Game/Maps/Staging_T2_PackedPlanets_Switch.Staging_T2_PackedPlanets_Switch",
+          "/Game/U32_Expansion/GW_CreativeModeForceKnownItemList",
+          "/Game/U32_Expansion/GW_InitialUnlocks",
+          "/Game/U32_Expansion/Items/GW_InitialKnownItemList",
+          "/Game/U32_Expansion/Items/HackedCatalog/GW_VP000_Unhack_ItemList",
+          "/Game/U32_Expansion/Items/HackedCatalog/GW_VP001_Unhack_ItemList",
+          "/Game/U32_Expansion/Items/HackedCatalog/GW_VP002_Unhack_ItemList",
+          "/Game/U32_Expansion/Items/HackedCatalog/InitialHackedItemList",
+          "/Game/U32_Expansion/U32_Expansion",
+          "/Game/U32_Expansion/U32_Expansion.U32_Expansion",
+          "/Game/UI/HUDInstance"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_000",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000",
+        "compression": "Zlib",
+        "name_count": 160,
+        "references": [
+          "/Game/Materials/GateTech/MI_Chamber_Activation_Light",
+          "/Game/Materials/GateTech/MI_Gate_Portal_SunRoom",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_000_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000_IT",
+        "compression": "Zlib",
+        "name_count": 38,
+        "references": [
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_000b",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000b.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000b",
+        "compression": "Zlib",
+        "name_count": 161,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Portal_SunRoom",
+          "/Game/Models/GateTech/gate_chamber_008_a_piece102",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000b_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_000b_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000b_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000b_IT",
+        "compression": "Zlib",
+        "name_count": 38,
+        "references": [
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000b",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_000c",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000c.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000c",
+        "compression": "Zlib",
+        "name_count": 160,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_008_c_piece301",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000c_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_000c_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000c_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000c_IT",
+        "compression": "Zlib",
+        "name_count": 45,
+        "references": [
+          "/Game/U32_Expansion/Items/U32_ExpansionItems",
+          "/Game/U32_Expansion/Items/U32_ExpansionItems.U32_ExpansionItems",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000c",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_001",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001",
+        "compression": "Zlib",
+        "name_count": 157,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_008_b_piece101",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_001_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001_IT",
+        "compression": "Zlib",
+        "name_count": 45,
+        "references": [
+          "/Game/U32_Expansion/Items/U32_ExpansionItems",
+          "/Game/U32_Expansion/Items/U32_ExpansionItems.U32_ExpansionItems",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_001b",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001b.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001b",
+        "compression": "Zlib",
+        "name_count": 161,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Portal_SunRoom",
+          "/Game/Models/GateTech/gate_chamber_008_b_piece102",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001b_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_001b_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001b_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001b_IT",
+        "compression": "Zlib",
+        "name_count": 45,
+        "references": [
+          "/Game/U32_Expansion/Items/U32_ExpansionItems",
+          "/Game/U32_Expansion/Items/U32_ExpansionItems.U32_ExpansionItems",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001b",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_001c",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001c.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001c",
+        "compression": "Zlib",
+        "name_count": 164,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Portal_SunRoom",
+          "/Game/Models/GateTech/gate_chamber_008_b_piece201",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001c_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_001c_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001c_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001c_IT",
+        "compression": "Zlib",
+        "name_count": 45,
+        "references": [
+          "/Game/U32_Expansion/Items/U32_ExpansionItems",
+          "/Game/U32_Expansion/Items/U32_ExpansionItems.U32_ExpansionItems",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001c",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_002",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002",
+        "compression": "Zlib",
+        "name_count": 157,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_008_c_piece101",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_002_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002_IT",
+        "compression": "Zlib",
+        "name_count": 45,
+        "references": [
+          "/Game/U32_Expansion/Items/U32_ExpansionItems",
+          "/Game/U32_Expansion/Items/U32_ExpansionItems.U32_ExpansionItems",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_002b",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002b.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002b",
+        "compression": "Zlib",
+        "name_count": 157,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_008_c_piece102",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002b_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_002b_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002b_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002b_IT",
+        "compression": "Zlib",
+        "name_count": 45,
+        "references": [
+          "/Game/U32_Expansion/Items/U32_ExpansionItems",
+          "/Game/U32_Expansion/Items/U32_ExpansionItems.U32_ExpansionItems",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002b",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_002c",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002c.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002c",
+        "compression": "Zlib",
+        "name_count": 161,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Portal_SunRoom",
+          "/Game/Models/GateTech/gate_chamber_008_c_piece201",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002c_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_002c_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002c_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002c_IT",
+        "compression": "Zlib",
+        "name_count": 45,
+        "references": [
+          "/Game/U32_Expansion/Items/U32_ExpansionItems",
+          "/Game/U32_Expansion/Items/U32_ExpansionItems.U32_ExpansionItems",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002c",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_002d",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002d.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002d",
+        "compression": "Zlib",
+        "name_count": 157,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_008_c_piece202",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002d_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_002d_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002d_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002d_IT",
+        "compression": "Zlib",
+        "name_count": 45,
+        "references": [
+          "/Game/U32_Expansion/Items/U32_ExpansionItems",
+          "/Game/U32_Expansion/Items/U32_ExpansionItems.U32_ExpansionItems",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002d",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_Base",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base",
+        "compression": "Zlib",
+        "name_count": 234,
+        "references": [
+          "/Game/Materials/GateTech/MI_Gate_Portal_SunRoom",
+          "/Game/Models/GateTech/gate_chamber_008_a_piece101",
+          "/Game/Slots/ResourceSlotBody",
+          "/Game/U32_Expansion/Storms/PS_Glitch_Puzzle_Burst_A"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Fragment_Base_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base_IT",
+        "compression": "Zlib",
+        "name_count": 57,
+        "references": [
+          "/Game/U32_Expansion/Items/U32_ExpansionItems",
+          "/Game/U32_Expansion/Items/U32_ExpansionItems.U32_ExpansionItems",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_Base",
+          "/Game/UI/Textures/Icons/ui_icon_glitchwalkers_gatewaypuzzlepiece"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Puzzle_000",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_000.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_000",
+        "compression": "Zlib",
+        "name_count": 137,
+        "references": [
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_000_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_Base",
+          "/Game/U32_Expansion/Puzzles/CounterhackKeyhole_000",
+          "/Game/UI/Textures/Icons/ui_icon_glitchwalkers_storm-alpha"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Puzzle_000_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_000_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_000_IT",
+        "compression": "Zlib",
+        "name_count": 42,
+        "references": [
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_000",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Puzzle_001",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_001.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_001",
+        "compression": "Zlib",
+        "name_count": 276,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_008_shell_b",
+          "/Game/Slots/ResourceSlot",
+          "/Game/U32_Expansion/Items/LynLogs/LynLog2",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/BP_GW_StormSpawnLocation_GlitchPlanet_StormID1",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001b_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_001c_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_001_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_Base",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked_StormID1",
+          "/Game/U32_Expansion/Puzzles/CounterhackKeyhole_001",
+          "/Game/UI/Textures/Icons/ui_icon_glitchwalkers_storm-delta"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Puzzle_001_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_001_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_001_IT",
+        "compression": "Zlib",
+        "name_count": 43,
+        "references": [
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_001",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_IT"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Puzzle_002",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_002.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_002",
+        "compression": "Zlib",
+        "name_count": 280,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_008_shell_c",
+          "/Game/Slots/ResourceSlot",
+          "/Game/U32_Expansion/Items/LynLogs/LynLog3",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/BP_GW_StormSpawnLocation_GlitchPlanet_StormID2",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000c_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002b_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002c_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_002d_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_Base",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked_StormID2",
+          "/Game/U32_Expansion/Puzzles/CounterhackKeyhole_002",
+          "/Game/UI/Textures/Icons/ui_icon_glitchwalkers_storm-zeta"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Puzzle_Base",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_Base.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_Base",
+        "compression": "Zlib",
+        "name_count": 450,
+        "references": [
+          "/Game/Models/GateTech/gate_chamber_001_shell_a",
+          "/Game/Models/GateTech/gate_chamber_008_shell_a",
+          "/Game/Slots/ResourceSlot",
+          "/Game/U32_Expansion/Items/LynLogs/LynLog1",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/BP_GW_StormSpawnLocation_GlitchPlanet_StormID0",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Fragment_000b_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_IT",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked_StormID0",
+          "/Game/U32_Expansion/Puzzles/CounterhackKeyhole_BASE",
+          "/Game/UI/Textures/Icons/ui_icon_glitchwalkers_hackedgateway"
+        ]
+      },
+      {
+        "name": "ChamberRepair_Puzzle_IT",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_IT.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_IT",
+        "compression": "Zlib",
+        "name_count": 53,
+        "references": [
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/ChamberRepair_Puzzle_Base"
+        ]
+      },
+      {
+        "name": "Chamber_2p_30s_Hacked",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked",
+        "compression": "Zlib",
+        "name_count": 153,
+        "references": [
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base"
+        ]
+      },
+      {
+        "name": "Chamber_2p_30s_Hacked_StormID0",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked_StormID0.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked_StormID0",
+        "compression": "Zlib",
+        "name_count": 136,
+        "references": [
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked",
+          "/Game/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_A",
+          "/Game/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_B"
+        ]
+      },
+      {
+        "name": "Chamber_2p_30s_Hacked_StormID1",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked_StormID1.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked_StormID1",
+        "compression": "Zlib",
+        "name_count": 138,
+        "references": [
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked",
+          "/Game/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_A",
+          "/Game/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_B"
+        ]
+      },
+      {
+        "name": "Chamber_2p_30s_Hacked_StormID2",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked_StormID2.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked_StormID2",
+        "compression": "Zlib",
+        "name_count": 140,
+        "references": [
+          "/Game/Scenarios/Gates/Chambers/Chamber_PowerFlow_Base",
+          "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/Chamber_2p_30s_Hacked",
+          "/Game/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_A",
+          "/Game/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_B"
+        ]
+      },
+      {
+        "name": "GatewayEngine_GlitchPlanet",
+        "pak_path": "Astro/Content/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/GatewayEngine_GlitchPlanet.uasset",
+        "game_path": "/Game/U32_Expansion/ProceduralGenerationAssets/PlacementActors/Gateways/GatewayEngine_GlitchPlanet",
+        "compression": "Zlib",
+        "name_count": 553,
+        "references": [
+          "/Game/Character/DesignAstro",
+          "/Game/Items/GateTech/GatewayKey_Radiated",
+          "/Game/Items/ItemTypes/GateTech/GatewayKey_Radiated",
+          "/Game/Models/GateTech/gate_engine_platform_walled_LynLair",
+          "/Game/Scenarios/Gates/Engines/GatewayEngine_Base",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_pole_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_arm_structure",
+          "/Game/Scenarios/Gates/Engines/gate_engine_floating_diamond_structure",
+          "/Game/U32_Expansion/Items/FinalEncounter/Frank_BP",
+          "/Game/U32_Expansion/Items/LynLogs/LynLog4"
+        ]
+      },
+      {
+        "name": "PS_GateTech_Puzzle_Solve_A",
+        "pak_path": "Astro/Content/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_A.uasset",
+        "game_path": "/Game/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_A",
+        "compression": "Zlib",
+        "name_count": 152,
+        "references": [
+          "/Game/U32_Expansion/Storms/M_VFX_Mesh_Stretch_Dyn_Add",
+          "/Game/U32_Expansion/Storms/M_VFX_Random_Blink_Add",
+          "/Game/U32_Expansion/Storms/SM_VFX_GateTech_Prism_A"
+        ]
+      },
+      {
+        "name": "PS_GateTech_Puzzle_Solve_B",
+        "pak_path": "Astro/Content/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_B.uasset",
+        "game_path": "/Game/U32_Expansion/Storms/PS_GateTech_Puzzle_Solve_B",
+        "compression": "Zlib",
+        "name_count": 152,
+        "references": [
+          "/Game/U32_Expansion/Storms/M_VFX_Mesh_Stretch_Dyn_Add",
+          "/Game/U32_Expansion/Storms/M_VFX_Random_Blink_Add",
+          "/Game/U32_Expansion/Storms/SM_VFX_GateTech_Prism_A"
+        ]
+      },
+      {
+        "name": "SM_VFX_GateTech_Cube_A",
+        "pak_path": "Astro/Content/U32_Expansion/Storms/SM_VFX_GateTech_Cube_A.uasset",
+        "game_path": "/Game/U32_Expansion/Storms/SM_VFX_GateTech_Cube_A",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": []
+      },
+      {
+        "name": "SM_VFX_GateTech_Prism_A",
+        "pak_path": "Astro/Content/U32_Expansion/Storms/SM_VFX_GateTech_Prism_A.uasset",
+        "game_path": "/Game/U32_Expansion/Storms/SM_VFX_GateTech_Prism_A",
+        "compression": "Zlib",
+        "name_count": 61,
+        "references": []
+      },
+      {
+        "name": "ui_icon_gate_chamber",
+        "pak_path": "Astro/Content/UI/Textures/Icons/Gate/ui_icon_gate_chamber.uasset",
+        "game_path": "/Game/UI/Textures/Icons/Gate/ui_icon_gate_chamber",
+        "compression": "None",
+        "name_count": 19,
+        "references": []
+      },
+      {
+        "name": "ui_icon_gate_chronos",
+        "pak_path": "Astro/Content/UI/Textures/Icons/Gate/ui_icon_gate_chronos.uasset",
+        "game_path": "/Game/UI/Textures/Icons/Gate/ui_icon_gate_chronos",
+        "compression": "None",
+        "name_count": 19,
+        "references": []
+      },
+      {
+        "name": "ui_icon_gate_station",
+        "pak_path": "Astro/Content/UI/Textures/Icons/Gate/ui_icon_gate_station.uasset",
+        "game_path": "/Game/UI/Textures/Icons/Gate/ui_icon_gate_station",
+        "compression": "None",
+        "name_count": 19,
+        "references": []
+      },
+      {
+        "name": "ui_icon_gate_sunroom",
+        "pak_path": "Astro/Content/UI/Textures/Icons/Gate/ui_icon_gate_sunroom.uasset",
+        "game_path": "/Game/UI/Textures/Icons/Gate/ui_icon_gate_sunroom",
+        "compression": "None",
+        "name_count": 19,
+        "references": []
+      }
+    ]
+  }
+}
